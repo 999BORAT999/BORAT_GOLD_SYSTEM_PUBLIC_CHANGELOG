@@ -24,7 +24,9 @@ The development record includes integration of existing and owner-supplied mater
 
 V1.2.32 adds historical-query efficiency, checked quotation-history continuation, bounded additional work and clearer display/latency diagnostics. [Detailed V1.2.32 record](releases/v1.2.32-cp59.1-demo-candidate.md). Live acceptance remains pending.
 
-The public changelog contains a separate entry for each of the 23 published private releases. The gaps between published version numbers are not filled with invented milestones.
+V1.2.33 addresses historical quotation-write overhead, repeated durable signal-state updates and controlled fault/recovery validation. [Detailed V1.2.33 record](releases/v1.2.33-cp59.1-demo-candidate.md). Demonstration acceptance remains pending.
+
+The public changelog contains a separate entry for each of the 24 published private releases. The gaps between published version numbers are not filled with invented milestones.
 
 ## Reliability work that is easy to miss in a feature list
 
@@ -67,13 +69,15 @@ The figures below retain their original scenario boundaries. They are not added 
 
 RED/GREEN means the documented regression reproduced a failure against the relevant baseline and passed after the targeted change. Focused reviews also identified problems requiring another repair cycle, including release-receipt parsing, acknowledgement identity, shared handoff races and a combined crash/restart recovery case. These repairs are part of the recorded effort; a later scoped PASS does not erase an earlier failed integrated run.
 
-## Latest uploaded package: V1.2.32
+## Latest uploaded package: V1.2.33
 
-The current release record contains **22 uploaded packages/releases**, ending with V1.2.32. The six newer release entries cover installer identity checks (V1.2.27 HF1), Windows background-output encoding (HF2), registry/chart-liveness work (V1.2.28), component and IPC archive delivery (V1.2.29), checkpoint/RAW/GAP work (V1.2.30), and page-first GAP, RAW progress and UI creation acknowledgement (V1.2.32).
+The current release record contains **24 uploaded packages/releases**, ending with V1.2.33. Separate detailed public entries exist for V1.2.32 and V1.2.33. The V1.2.31 historical entry continues to describe page-first GAP work, RAW progress and UI creation acknowledgement; those results are not relabeled as V1.2.32 or V1.2.33.
 
-V1.2.32 has **931 deployment files**. Its package labels include AutoTrader V1.1.23, Research 1.2.25, Radar V1.0.136 and Brain Office 1.0.21. Against V1.2.30, its manifest-listed package has 51 added, 37 changed and 0 removed files; the deployment tree has 0 added, 20 changed and 0 removed files.
+V1.2.33 has **931 deployment files**. Its package labels include AutoTrader V1.1.23, main host V1.2.28, Research 1.2.27, Radar V1.0.137, Brain Office 1.0.21 and installer 1.2.33. Against V1.2.32, its manifest-listed package has 37 added, 36 changed and 0 removed files; the deployment tree has 0 added, 19 changed and 0 removed files.
 
-The six existing local ZIP copies were checked against their published GitHub digests and sizes, CRC and full manifests on 2026-11-29. The private Git source baseline remains V1.2.26; it is not relabeled as V1.2.32. Product builds and live acceptance were not rerun. V1.2.32 records LIVE_HOTFIX_NOT_MEASURED and remains a DEMO candidate.
+The new package addresses historical quotation-write overhead and repeated durable signal-state writes, with controlled fault/recovery and parity evidence. Its original ZIP was checked locally by CRC and all 29,293 canonical manifest rows; the uploaded asset digest and size are checked against that local archive. These checks are distinct from the six earlier package checks and the historical sixteen-package audit, whose dates and scope remain unchanged.
+
+The private Git source baseline remains V1.2.26. Product builds, native tests and live acceptance were not rerun for this publication. V1.2.33 records LIVE_HOTFIX_NOT_MEASURED and remains a DEMO candidate. [Read the complete V1.2.33 change record](releases/v1.2.33-cp59.1-demo-candidate.md).
 
 ## V1.2.26 — historical verified source baseline (2026-11-22)
 

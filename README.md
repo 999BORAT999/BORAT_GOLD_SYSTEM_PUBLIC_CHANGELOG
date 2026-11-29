@@ -2,7 +2,7 @@
 
 A detailed development record of a private MetaTrader 5 software project: BORAT Radar, AutoTrader, Research Bot Centrum and Brain Office. This record documents engineering work, package revisions, fixes, measured regressions, review findings and remaining acceptance work.
 
-**Latest uploaded package: CP59.1 V1.2.32 — DEMO hotfix candidate.** The package records release_ready=false, deployment_authorized=false, trading_arm_enabled=false and LIVE_HOTFIX_NOT_MEASURED. This is package metadata, not a new observation of the current terminal. Newest package, publication status and completed runtime acceptance are separate facts.
+**Latest uploaded package: CP59.1 V1.2.33 — DEMO hotfix candidate.** The package records release_ready=false, deployment_authorized=false, trading_arm_enabled=false and LIVE_HOTFIX_NOT_MEASURED. This is package metadata, not a new observation of the current terminal. Newest package, publication status and completed runtime acceptance are separate facts.
 
 The source code, executable packages, private audit logs and distribution downloads remain private. Public technical descriptions, module identifiers, recovery mechanisms, scoped test results and performance measurements are intentionally retained. Credentials, account identifiers, private paths and private repository links are excluded.
 
@@ -12,7 +12,6 @@ The work spans native MQL5 application components, persistent state and SQLite d
 
 | Work area | Documented engineering work |
 |---|---|
-| [v1.2.32-cp59.1-demo-candidate](releases/v1.2.32-cp59.1-demo-candidate.md) | Istorijos paieška ir tęstinumas, darbo ciklo ribojimas, atvaizdavimo ir delsų diagnostika. |
 | Radar and execution | Signal/context handoff, order and position identity, multi-leg handling, restart recovery, persistent risk state, execution priority and operator feedback. |
 | Research | Ordered source inputs, positive/negative evaluation evidence, native-versus-virtual result boundaries, historical gaps, explicit unknown costs and source/version provenance. |
 | Brain Office | Catalogue, detail cards, periods and source filters, analytics, TOP/EXIT work, comparison/export, health visibility and incremental processing. |
@@ -32,16 +31,18 @@ The audit found a real CP59 / V1.2.0 packaging issue: 13 historical-document siz
 
 This is archive maintenance, not a new software/strategy version, compilation, terminal installation, runtime acceptance or profitability result. No package code or installer was executed for these checks. The full failed initial audit is retained privately alongside the correction evidence; a later PASS does not erase the detected issue.
 
-## Naujas leidimas — V1.2.32
+## Naujas leidimas — V1.2.33
 
-[Visas išsamus V1.2.32 pakeitimų aprašas](releases/v1.2.32-cp59.1-demo-candidate.md). Istorijos apdorojimo ir atvaizdavimo pataisų DEMO kandidatas. Gyvas priėmimas dar nepatvirtintas.
+[Visas išsamus V1.2.33 pakeitimų aprašas](releases/v1.2.33-cp59.1-demo-candidate.md). Istorijos rašymo ir signalų būsenos kartojimo pataisų DEMO kandidatas; gyvas priėmimas dar nepatvirtintas.
 
 ## Version and release navigation
 
-All **23 currently published private release records** have a corresponding public entry below. This count does not imply that every intermediate working version was published. System versions, CP milestones, package revisions, hotfix labels and component versions identify different layers; R2–R8.1 are not automatically new strategy versions.
+All **24 currently published private release records** have a corresponding public entry below. This count does not imply that every intermediate working version was published. System versions, CP milestones, package revisions, hotfix labels and component versions identify different layers; R2–R8.1 are not automatically new strategy versions.
 
 | Release identifier | Main documented work |
 |---|---|
+| [v1.2.33-cp59.1-demo-candidate](releases/v1.2.33-cp59.1-demo-candidate.md) | Kotiruočių istorijos įrašymas, pakartotinių būsenos rašymų mažinimas ir atkūrimo patikros. |
+| [v1.2.32-cp59.1-demo-candidate](releases/v1.2.32-cp59.1-demo-candidate.md) | Istorijos paieška ir tęstinumas, darbo ciklo ribojimas, atvaizdavimo ir delsų diagnostika. |
 | [v1.2.31-cp59.1-demo-candidate](#release-v1-2-31-cp59-1-demo-candidate) | GAP puslapio užklausos, RAW pirmos eilutės progresas, UI kūrimo patvirtinimas ir delsų diagnostika. |
 | [v1.2.30-cp59.1-demo-candidate](#release-v1-2-30-cp59-1-demo-candidate) | Checkpoint atkūrimas, EA1/Radar etapų diagnostika ir EA2 RAW/GAP darbo sąnaudos. |
 | [v1.2.29-cp59.1-demo-candidate](#release-v1-2-29-cp59-1-demo-candidate) | Komponentų suderinimas, IPC archyvavimas, istorijos/atsarginių kopijų keliai ir savininko atidėtų darbų apskaita. |

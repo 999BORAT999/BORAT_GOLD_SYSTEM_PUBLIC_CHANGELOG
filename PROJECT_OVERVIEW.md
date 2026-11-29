@@ -69,11 +69,11 @@ The figures below retain their original scenario boundaries. They are not added 
 
 RED/GREEN means the documented regression reproduced a failure against the relevant baseline and passed after the targeted change. Focused reviews also identified problems requiring another repair cycle, including release-receipt parsing, acknowledgement identity, shared handoff races and a combined crash/restart recovery case. These repairs are part of the recorded effort; a later scoped PASS does not erase an earlier failed integrated run.
 
-## Latest uploaded package: V1.2.45
+## Latest uploaded package: V1.2.46
 
-The record contains **36 uploaded packages/releases**. V1.2.45 preserves pinned market-state identity across restarts, distinguishes closed-market waiting from real history faults, retries helper startup safely and records selected system rejections without treating them as trades. [Extended change record](releases/v1.2.45-cp59.1-demo-candidate.md).
+The record contains **37 uploaded packages/releases**. V1.2.46 removes false zero-length input gaps only under verified continuity without open virtual exposure, distinguishes startup from stale health and records conservative archive identity/preservation rules. [Extended change record](releases/v1.2.46-cp59.1-demo-candidate.md).
 
-The package contains **945 deployment files**. Against V1.2.44, its canonical manifest lists 27 added, 50 changed and 0 removed files; the deployment tree has 1 added, 30 changed and 0 removed files. CRC and all 29685 manifest rows passed locally; uploaded digest and size are checked against that original.
+The package contains **945 deployment files**. Against V1.2.45, its canonical manifest lists 26 added, 42 changed and 0 removed files; the deployment tree has 0 added, 22 changed and 0 removed files. CRC and all 29711 manifest rows passed locally; uploaded digest and size are checked against that original.
 
 Product test/build evidence is scoped in the release entry; no product installation, trading, compilation or native fixture was performed for publication. Earlier audit dates remain separate. The Git source baseline remains V1.2.26; complete new-version source is in the private ZIP. Live acceptance is a separate fact from this upload.
 

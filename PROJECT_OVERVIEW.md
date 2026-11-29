@@ -26,7 +26,7 @@ V1.2.32 adds historical-query efficiency, checked quotation-history continuation
 
 V1.2.33 addresses historical quotation-write overhead, repeated durable signal-state updates and controlled fault/recovery validation. [Detailed V1.2.33 record](releases/v1.2.33-cp59.1-demo-candidate.md). Demonstration acceptance remains pending.
 
-The public changelog contains a separate entry for each of the 25 published private releases. The gaps between published version numbers are not filled with invented milestones.
+The public changelog contains a separate entry for each of the 26 published private releases. The gaps between published version numbers are not filled with invented milestones.
 
 ## Reliability work that is easy to miss in a feature list
 
@@ -69,13 +69,15 @@ The figures below retain their original scenario boundaries. They are not added 
 
 RED/GREEN means the documented regression reproduced a failure against the relevant baseline and passed after the targeted change. Focused reviews also identified problems requiring another repair cycle, including release-receipt parsing, acknowledgement identity, shared handoff races and a combined crash/restart recovery case. These repairs are part of the recorded effort; a later scoped PASS does not erase an earlier failed integrated run.
 
-## Latest uploaded package: V1.2.34
+## Latest uploaded package: V1.2.35
 
-The current record contains **25 uploaded packages/releases**. V1.2.34 addresses periodic state-save queue pressure, historical quotation reading, focused tick-path work and clearer latency diagnostics. [Detailed V1.2.34 record](releases/v1.2.34-cp59.1-demo-candidate.md).
+The current record contains **26 uploaded packages/releases**. V1.2.35 repairs calendar-coverage interpretation, processing of a distinct new signal after a confirmed earlier rejection, and status explanation readback. [Detailed V1.2.35 record](releases/v1.2.35-cp59.1-demo-candidate.md).
 
-The package has **934 deployment files**. Its labels include AutoTrader V1.1.23, main host V1.2.29, Research 1.2.28, Radar V1.0.137, Brain Office 1.0.21, History Reader 1.0.2 and installer 1.2.34. Against V1.2.33, 49 package files were added, 36 changed and 0 removed; the deployment tree has 3 added, 19 changed and 0 removed files.
+The package contains **936 deployment files**. Its labels include AutoTrader V1.1.24, main host V1.2.30, Research 1.2.29, Radar V1.0.137, Brain Office 1.0.21, popup 1.2.23, History Reader 1.0.2 and installer 1.2.35. Against V1.2.34, 38 package files were added, 38 changed and 0 removed; the deployment tree has 2 added, 21 changed and 0 removed files.
 
-The original ZIP passed CRC and all 29,342 canonical manifest rows. The uploaded digest and size are verified against that local archive. Earlier audit dates and scopes remain separate. The Git source baseline stays V1.2.26. Product builds, isolated native tests and live acceptance were not rerun for publication. This remains a DEMO candidate with LIVE_HOTFIX_NOT_MEASURED; queue behavior, reader workload and total live callback latency require new measurement.
+The original ZIP passed CRC and all 29,380 canonical manifest rows. The uploaded digest and size are checked against that archive. Product evidence covers 16 executables: 11 compiled in this release and 5 parent artifacts checked against matching sources/compiler evidence, all reports listing 0 errors and 0 warnings. It is not a claim of 16 new compilations.
+
+Earlier audit dates and scopes remain separate, and the Git source baseline stays V1.2.26. Product builds, native tests and live acceptance were not rerun for publication. This remains a DEMO candidate with LIVE_HOTFIX_NOT_MEASURED. Calendar behavior, new-signal handling after rejection and status explanations require a separately authorized demonstration session.
 
 ## V1.2.26 — historical verified source baseline (2026-11-22)
 

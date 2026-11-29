@@ -2,7 +2,7 @@
 
 Ši apžvalga paaiškina BORAT GOLD SYSTEM kūrimo, integravimo, taisymo ir tikrinimo darbus pagal išsaugotus leidimų aprašus bei jų įrodymus. Ji apima Radar, AutoTrader, Research Bot Centrum ir nuo CP59 atsiradusį Brain Office. Tai dokumentuota programinės įrangos raida: atskirai aprašomi įgyvendinti pakeitimai, izoliuoti bandymai, nustatytos problemos ir dar neatliktas gyvas priėmimas.
 
-Istorijoje yra **41 paskelbtas privatus leidimas**, o naujausias pilnas paketas yra **V1.2.50**. Kiekvienam leidimui pateikiamas atskiras išsamus lietuviškas viešas įrašas. Privačioje pusėje saugomas pilnas paketas, jo kontrolinės sumos, išsamesnė techninė analizė ir pirminiai įrodymai. Versijų numerių tarpai neužpildomi išgalvotais leidimais: aprašoma tai, kas iš tikrųjų paskelbta.
+Istorijoje yra **42 paskelbti privatūs leidimai**, o naujausias pilnas paketas yra **V1.2.50**. Kiekvienam leidimui pateikiamas atskiras išsamus lietuviškas viešas įrašas. Privačioje pusėje saugomas pilnas paketas, jo kontrolinės sumos, išsamesnė techninė analizė ir pirminiai įrodymai. Versijų numerių tarpai neužpildomi išgalvotais leidimais: aprašoma tai, kas iš tikrųjų paskelbta.
 
 ## Projekto paskirtis ir atsakomybės
 
@@ -75,13 +75,15 @@ Atsarginės kopijos ir atkūrimo kvitai taip pat vertinami pagal faktinę apimt�
 
 Kontrolinio ankstesnės versijos nesėkmingo scenarijaus ir pataisyto varianto palyginimas padeda parodyti pataisos poveikį. Jis nepanaikina ankstesnių nepraėjusių bendrų stebėjimų. Pavyzdžiui, V1.2.25 viso demonstracinio stebėjimo rezultatas išliko neigiamas; vėlesnė tikslinė sėkmė jo neperrašo atgaline data.
 
-## Naujausias pilnas paketas — V1.2.50
+## Naujausias pilnas paketas — V1.2.51
 
-[Išsamus V1.2.50 pakeitimų aprašas](releases/v1.2.50-cp59.1-demo-candidate.md) nagrinėja pirmo Radar ciklo darbą, signalų išsaugojimą, uždarymą ir atkūrimą, dalinių rezultatų interpretaciją, istorinių šaltinių sveikatą bei vėluojančius makro duomenis. Tekste atskirai nurodyta, kurios tikslinės patikros praėjo ir kurie bendri laiko tikslai liko nepasiekti.
+V1.2.51 patikslina makro duomenų prieinamumo pateikimą EA1 ir Brain Office, išlaiko istorinę NOT_EVALUABLE baigtį, paskirsto paleidimo darbus ir uždarytoje sesijoje parodo patvirtintą išsaugotą Paper būseną iki pirmos kotiruotės. Sumažintas perteklinis foninių komponentų darbas, tačiau visas MT5 apkrovos ir paleidimo priėmimas dar nepatvirtintas. Paketo ataskaitos sudarymo metu tai buvo gyvai dar neįdiegtas demonstracinis pataisų kandidatas.
 
-Pakete yra 958 diegimo failai. Palyginti su V1.2.49, pilname manifeste pridėta 30 ir pakeisti 64 failai, pašalintų nėra. Diegimo dalyje pridėti 4 ir pakeisti 44 failai. Prieš ankstesnį publikavimą patikrinta ZIP CRC ir visi 29 828 manifesto įrašai; įkelto priedo dydis bei kontrolinė suma sutikrinti su originalu. Šie skaičiai aprašo failų rinkinį, o ne naujų funkcijų, strategijų ar dirbtų valandų kiekį.
+[Išsamus leidimo įrašas](releases/v1.2.51-cp59.1-demo-candidate.md) atskiria atliktas pataisas, tikslinius bandymus ir likusius priėmimo apribojimus.
 
-Dokumentacijos sutvarkymas nepaleidžia produkto, nekompiliuoja programų ir nesuteikia naujo gyvo priėmimo. Privačios Git šaltinių atskaitos versija išlieka V1.2.26, o naujesnio pilno paketo turinys saugomas atitinkamame privačiame ZIP. Naujausia dokumentacija ir istorinis šaltinių atskaitos taškas sąmoningai įvardijami atskirai, kad jų nebūtų galima supainioti.
+Pakete yra 959 diegimo failai. Palyginti su V1.2.50, pilname manifeste pridėta 29, pakeista 61 ir pašalinta 0 failų; diegimo dalyje atitinkamai 1, 41 ir 0. Patikrinta ZIP CRC ir visi 29857 manifesto įrašai. Šie skaičiai apibūdina failų rinkinį, ne funkcijų ar darbo valandų kiekį.
+
+Paskelbimo metu produktas nediegiamas ir jo istoriniai testai nekartojami. Git šaltinių atskaita išlieka V1.2.26, pilnas naujos versijos turinys yra privačiame ZIP.
 
 ## Archyvo tikrinimo istorija ir jos ribos
 

@@ -69,11 +69,11 @@ The figures below retain their original scenario boundaries. They are not added 
 
 RED/GREEN means the documented regression reproduced a failure against the relevant baseline and passed after the targeted change. Focused reviews also identified problems requiring another repair cycle, including release-receipt parsing, acknowledgement identity, shared handoff races and a combined crash/restart recovery case. These repairs are part of the recorded effort; a later scoped PASS does not erase an earlier failed integrated run.
 
-## Latest uploaded package: V1.2.43
+## Latest uploaded package: V1.2.44
 
-The record contains **34 uploaded packages/releases**. V1.2.43 reorganizes expert delivery and startup references, preserves archived originals, aligns the selected profile and checks DLL permissions independently from trading permission. [Extended change record](releases/v1.2.43-cp59.1-demo-candidate.md).
+The record contains **35 uploaded packages/releases**. V1.2.44 reuses verified system-owned helper charts across restarts, preserves live helper leases and protects manual or user-modified charts while resolving proven empty duplicates. [Extended change record](releases/v1.2.44-cp59.1-demo-candidate.md).
 
-The package contains **943 deployment files**. Against V1.2.42, its canonical manifest lists 52 added, 46 changed and 23 removed files; the deployment tree has 23 added, 22 changed and 23 removed files. CRC and all 29631 manifest rows passed locally; uploaded digest and size are checked against that original.
+The package contains **944 deployment files**. Against V1.2.43, its canonical manifest lists 27 added, 50 changed and 0 removed files; the deployment tree has 1 added, 30 changed and 0 removed files. CRC and all 29658 manifest rows passed locally; uploaded digest and size are checked against that original.
 
 Product test/build evidence is scoped in the release entry; no product installation, trading, compilation or native fixture was performed for publication. Earlier audit dates remain separate. The Git source baseline remains V1.2.26; complete new-version source is in the private ZIP. Live acceptance is a separate fact from this upload.
 

@@ -1,156 +1,108 @@
-# BORAT GOLD SYSTEM — development overview
+# BORAT GOLD SYSTEM — projekto darbų ir raidos apžvalga
 
-This page explains the engineering effort recorded in the public release history. It is based on the project's release descriptions and scoped audit summaries. It is a retrospective documentation view, not a new source-code audit or a claim of completed runtime acceptance.
+Ši apžvalga paaiškina BORAT GOLD SYSTEM kūrimo, integravimo, taisymo ir tikrinimo darbus pagal išsaugotus leidimų aprašus bei jų įrodymus. Ji apima Radar, AutoTrader, Research Bot Centrum ir nuo CP59 atsiradusį Brain Office. Tai dokumentuota programinės įrangos raida: atskirai aprašomi įgyvendinti pakeitimai, izoliuoti bandymai, nustatytos problemos ir dar neatliktas gyvas priėmimas.
 
-## What the project contains
+Istorijoje yra **41 paskelbtas privatus leidimas**, o naujausias pilnas paketas yra **V1.2.50**. Kiekvienam leidimui pateikiamas atskiras išsamus lietuviškas viešas įrašas. Privačioje pusėje saugomas pilnas paketas, jo kontrolinės sumos, išsamesnė techninė analizė ir pirminiai įrodymai. Versijų numerių tarpai neužpildomi išgalvotais leidimais: aprašoma tai, kas iš tikrųjų paskelbta.
 
-BORAT GOLD SYSTEM brings together Radar, AutoTrader, Research Bot Centrum and, from CP59, Brain Office. The recorded work covers execution, non-executing research, operator tools, analytical views, deployment and evidence handling. Keeping these responsibilities explicit is a recurring part of the project: a research observation is not automatically a broker trade, a catalogue identity is not automatically an active strategy, and an isolated PASS is not a live acceptance certificate.
+## Projekto paskirtis ir atsakomybės
 
-The development record includes integration of existing and owner-supplied material as well as new implementation and repair work. Retaining source provenance is part of the work; this overview does not claim sole original authorship of every included strategy or historical dependency.
+Radar pateikia rinkos bei sistemos konteksto informaciją, AutoTrader apima vykdymo ir naudotojo valdymo dalį, Research Bot Centrum nagrinėja tyrimų duomenis ir demonstracinius rezultatus, o Brain Office suteikia katalogo, būsenų ir analitikos vaizdą. Viešas aprašas paaiškina šių darbo sričių paskirtį neatskleisdamas privačių realizavimo mechanizmų ar strategijų formulių.
 
-## How the work developed
+Vienas nuolatinių projekto darbų — teisingai atskirti skirtingų rūšių rezultatus. Tyrimo signalas savaime nėra brokerio įvykdytas sandoris. Katalogo įrašas nėra įrodymas, kad botas aktyvus ar priimtas gyvai prekybai. Sėkmingas izoliuotas scenarijus nepatvirtina visos prijungtos sistemos veikimo. Šios ribos išlaikomos ir tada, kai leidime pateikiama daug funkcijų ar sėkmingų patikrų.
 
-| Phase | Engineering direction | Why it mattered |
+Projektas apima ir ankstesnių bei savininko pateiktų komponentų integravimą. Todėl atliktas integravimo, kilmės sutikrinimo ar suderinamumo atkūrimo darbas nėra pristatomas kaip visų įtrauktų strategijų sukūrimas nuo nulio. Kilmės išsaugojimas padeda tiksliai parodyti, kas pridėta, kas pataisyta ir kokį ankstesnį elgesį reikėjo išlaikyti.
+
+## Pagrindiniai raidos etapai
+
+| Etapas | Dokumentuota darbų kryptis | Praktinė reikšmė |
 |---|---|---|
-| CP58 R2–R3 | Complete package handoff, declared deployment payload, manifests, installer contracts and package-consistency checks. | Made delivery reproducible and distinguished deployment files from the larger retained history/evidence package. |
-| CP58 R4 | Narrow recovery correction for a validated empty initial state. | Avoided turning a specific recovery exception into blanket acceptance of missing or damaged state. |
-| CP58 R5 | Operator settings, persistent peak/drawdown/emergency state, order journals, consistent Research export and safer rollback. | Extended the work beyond signal logic into durable risk accounting and recoverable operations. |
-| CP58 R6 | Research integration, precise typed-state/cache decoding, native/virtual boundaries and EXIT persistence. | Preserved source behavior and uncertainty while expanding integration; owner exceptions remained documented. |
-| CP58 R7 | Separation of trading authority and Research work, single-writer responsibilities and durable event transfer. | Reduced ambiguity about which component can trade, which can write a database and when a fact is acknowledged. |
-| CP58 R8–R8.1 | Risk/recovery safeguards, health and UTC quality, execution priorities, history warm-up, EXIT consolidation and deployment planning. | Made operational readiness and retained historical gaps more visible while addressing scheduling and recovery issues. |
-| CP59 / V1.2.0 | Brain Office catalogue, adapters, analytics, TOP/EXIT, comparisons/export and guarded data ownership. | Added an operator/research analysis layer; catalogue scale was not presented as proven strategy profitability. |
-| CP59.1 / V1.2.1 and HF12 | Lifecycle and interface fixes, shared preflight, catalogue detail, health fairness, versioned identity and timing diagnostics. | Improved operator feedback and evidence continuity; version/manifest and performance follow-up remained explicit. |
-| V1.2.23–V1.2.26 | Incremental processing, durable queues, exact-input evidence, file-race recovery, checkpoint reuse and stronger release validation. | Targeted repeated work, data loss/duplication windows and misleading diagnostics without inventing missing historical results. |
+| CP58 R2–R3 | Pilnas perdavimo paketas, diegimo rinkinio atskyrimas, turinio ir diegiklio sutarties patikros. | Galima identifikuoti konkrečią perduotą versiją ir atskirti diegiamus failus nuo didesnės istorijos bei įrodymų rinkinio. |
+| CP58 R4 | Siauro pradinės tuščios būsenos atkūrimo atvejo pataisa. | Vieno teisėto atvejo sutvarkymas nepaverčiamas leidimu priimti bet kokią sugadintą ar nežinomą būseną. |
+| CP58 R5 | Nustatymai, patvarios rizikos būsenos, vykdymo įvykių apskaita, tyrimų eksportas ir atkūrimo patikros. | Darbas apima duomenų išsaugojimą ir saugų veiklos tęsimą, o ne vien signalų skaičiavimą. |
+| CP58 R6 | Tyrimų integracija, būsenų tikslumas, originalių ir virtualių rezultatų skirtis, išėjimų tyrimai. | Plečiant aprėptį išsaugomos kilmės ir nežinomų rezultatų ribos; savininko išimtys lieka aiškios. |
+| CP58 R7 | Aiškesnis vykdymo ir nevykdančių tyrimų darbų atskyrimas bei atkūrimo scenarijai. | Tyrimo duomenų apdorojimas nesupainiojamas su teise pateikti brokerio pavedimą. |
+| CP58 R8–R8.1 | Rizikos ir atkūrimo apsaugos, duomenų kokybė, sveikatos rodymas, pradinis istorijos paruošimas ir diegimo planas. | Aiškiau matoma parengtis, tikri trūkiai ir dar neįvykdytos priėmimo sąlygos. |
+| CP59 / V1.2.0 | Brain Office pagrindas: katalogas, analitika, palyginimai, eksportas ir istorinių duomenų tikrinimas. | Atsiranda papildomas tyrimų bei operatoriaus analizės sluoksnis, nesutapatinant katalogo dydžio su pelningumu. |
+| CP59.1 / V1.2.1 ir HF12 | Gyvavimo ciklas, sąsaja, katalogo detalės, būsenų eilė, kilmės ir delsų diagnostika. | Tikslinami naudotojo paaiškinimai bei atsekamumas; likę versijų ir našumo klausimai neištrinami. |
+| V1.2.23–V1.2.26 | Pradinių ir pasikartojančių darbų paskirstymas, išsaugojimas, atkūrimas, įvesties tikrinimas ir tikslesnis būsenų rodymas. | Taisomi duomenų praradimo, pasikartojimo ir klaidinančios diagnostikos atvejai neišgalvojant trūkstamų istorinių rezultatų. |
+| V1.2.27 HF1–V1.2.31 | Diegiklio ir pranešimų pataisos, komponentų priežiūra, istorijos bei užlaikymų tyrimas. | Atskiri mažos apimties pataisymai išlaiko savo ribas ir nėra pristatomi kaip visos sistemos naujas priėmimas. |
+| V1.2.32–V1.2.38 | Istorijos skaitymas ir įrašymas, būsenų išsaugojimas, kalendoriaus ir langų tęstinumas. | Mažinamas pasikartojantis darbas ir tikslinamas naudotojui matomas paaiškinimas. |
+| V1.2.39–V1.2.46 | Signalų ir istorijos tęstinumas, atkūrimo patikimumas, sesijos būsena, profilis ir pagalbiniai langai. | Sėkmingai perduotas ar atkurtas įvykis atskiriamas nuo nežinomo rezultato ir dar nepatvirtintos aplinkos. |
+| V1.2.47–V1.2.50 | Priežiūros bei paleidimo užlaikymai, duomenų istorijos taisymas, langai, uždarymas ir vėluojantys makro duomenys. | Dokumentuojamos ir tikslinių pataisų sėkmės, ir nepasiekti bendri laiko tikslai. |
 
-V1.2.32 adds historical-query efficiency, checked quotation-history continuation, bounded additional work and clearer display/latency diagnostics. [Detailed V1.2.32 record](releases/v1.2.32-cp59.1-demo-candidate.md). Live acceptance remains pending.
+## Patikimumo darbai, kurių neparodo vien funkcijų sąrašas
 
-V1.2.33 addresses historical quotation-write overhead, repeated durable signal-state updates and controlled fault/recovery validation. [Detailed V1.2.33 record](releases/v1.2.33-cp59.1-demo-candidate.md). Demonstration acceptance remains pending.
+### Išsaugojimas ir tęsinys po pertraukimo
 
-The public changelog contains a separate entry for each of the 28 published private releases. The gaps between published version numbers are not filled with invented milestones.
+Leidimų istorijoje daug dėmesio skiriama tam, ar priimti duomenys išlieka nutrūkus procesui, ar juos galima teisingai pratęsti ir ar pakartojimas nesukuria dublikato. Neužtenka, kad vieną kartą ekrane pasirodytų laukiamas rezultatas. Reikia patikrinti, ką sistema matys po uždarymo, kokį darbą laikys užbaigtu ir kas nutiks nesėkmingo bandymo metu.
 
-## Reliability work that is easy to miss in a feature list
+Vėlesnės pataisos taip pat nagrinėja dalinai užbaigtą darbą: viena jo dalis gali būti išsaugota, o kita dar neatnaujinta. Toks atvejis turi būti suderintas pagal turimus įrodymus. Nepastebėtas uždarymas negali būti tyliai paverstas žinomu išėjimu, jo kaina ar sąnaudomis. Viešai aprašoma šio darbo paskirtis ir rezultatas; tikslūs atkūrimo protokolai bei vidinių duomenų formatų sutartys lieka privačiai.
 
-### Persistence and interruption recovery
+### Istoriniai duomenys ir nežinomi rezultatai
 
-The project records durable event handoff, source/run/content identity checks, acknowledgement after the relevant database commit, retained pending work and restart reconciliation. These mechanisms are intended to avoid acknowledging work that has not actually been recorded or accepting an unrelated state after restart.
+Projektas skiria tikrą užbaigtą neigiamą rezultatą nuo trūkstamos įvesties, neužbaigto pradinio paruošimo, nepavykusio įrašymo ar dalinio vertinimo. Šių aplinkybių negalima sutraukti į vieną įprastą laimėjimų ir pralaimėjimų skaitiklį. Jei reikalingas duomuo nepatvirtintas, jo nežinomumas yra svarbi informacija, kuri turi išlikti matoma.
 
-Later work addresses a more specific interruption window: a derived projection may already exist in the database while its companion runtime checkpoint has not advanced. Recovery must bind the previous and current state to matching evidence. An unobserved close remains unobserved; its price, excursions and costs are not synthesized.
+Tas pats taikoma sąnaudoms. Bruto taškų rezultatas dar neįrodo piniginio neto rezultato, jei trūksta dydžio, valiutos, komisinių ar kitų būtinų faktų. Tyrimų, demonstraciniai ir brokerio rezultatai išlaiko atskirą kilmę. Viešai nepateikiama savininko privati sandorių istorija, sąskaitos duomenys ar iš jų išvestos asmeninės finansinės suvestinės.
 
-This is state-management and evidence work, not a new profitability claim.
+### Naudotojo sąsaja ir būsenų paaiškinimai
 
-### Historical data quality and costs
+Darbas apima ne vien rodinių piešimą. Tikrinta, ar pagrindinis ir papildomas langas atsidaro be dublikatų, ar išlaikoma naudotojo pasirinkta padėtis, ar paleidimo metu neatimamas fokusas jau pradėjus dirbti kitur. Tikrinta ir tai, ar papildomas paaiškinimas atspindi tikrą klaidos priežastį, o ne tik parodo bendrą neigiamą žodį.
 
-The release history distinguishes a genuine completed negative evaluation from a missing input, unfinished warm-up, failed write or incomplete evaluation. GAP, UNKNOWN, NOT_EVALUABLE and unverified provenance remain visible rather than being converted into ordinary wins, losses or coverage.
+Paleidimas, uždaryta rinkos sesija, nepakankama istorija ir tikras gedimas turi skirtingą prasmę. Sveikatos skydelio ramumas nėra savaiminis kokybės įrodymas: svarbu, kad patvirtinta problema nebūtų paslėpta. Todėl tinkamas teigiamas scenarijus lyginamas ir su neigiamais atvejais, kuriuose klaida turi likti matoma.
 
-Cost accounting similarly requires verified inputs and an approved model. A recorded gross point result does not establish net money when size, FX, commission, swap or fees are missing. Source-study, paper/shadow and broker outcomes remain different evidence categories.
+### Diegimas ir parengties patikros
 
-### Operator tools and delivery
+Leidimuose atskiriami paketo patikrinimas, planuojamų pakeitimų parodymas, failų nukopijavimas, programos paleidimas ir veikimo priėmimas. Šie žingsniai nėra vienas ir tas pats. Sėkmingas diegimo planas neįrodo, kad planas pritaikytas. Nukopijuoti failai neįrodo, kad grafikas pradėjo tinkamai veikti. Izoliuota patikra neįrodo prijungto brokerio atsako.
 
-The work also includes catalogue/detail views, source and period selection, clearer ARM/HALT explanations, export feedback, health queues, Telegram diagnostics, installer preflight, recognized-installation handling, backups and rollback receipts.
+Atsarginės kopijos ir atkūrimo kvitai taip pat vertinami pagal faktinę apimtį. Dalinis atkūrimas negali būti pavadintas pilnai sėkmingu. Neatpažinta aplinka neturi būti laikoma patikrinta vien dėl panašaus jos vardo. Viešas aprašas pateikia šias vartotojui svarbias ribas, o konkrečias privačios aplinkos tapatybes ir techninius leidimų parametrus palieka privačiai.
 
-A presentation fix does not change trading permission. A successful file comparison does not prove the interface was exercised in a live terminal. An installer plan describes intended changes; it is not a receipt showing those changes were applied.
+## Dokumentuotų patikrų pavyzdžiai
 
-## Concrete examples of recorded verification
+Žemiau pateikti skaičiai turi konkrečią kilmę ir apimtį. Jie nesudedami į vieną bendrą projekto testų skaičių, nes ataskaitos gali apimti paveldėtus arba pasikartojančius scenarijus.
 
-The figures below retain their original scenario boundaries. They are not added together into a total test count because fixtures, checks and reports can overlap.
-
-| Release / work item | Recorded evidence | Practical limit |
+| Leidimas | Dokumentuotas įrodymas | Ką būtina atskirti |
 |---|---|---|
-| CP58 R2 | 32/32 release-build checks, 10/10 installer-contract checks; additional MQL, Python and local-database fixtures. | Controlled package/integration evidence; no full owner-terminal or broker acceptance. |
-| CP58 R3 | 48/48 package checks and an installer run against a temporary target. | No change to the owner's terminal and no new live-market certification. |
-| CP58 R4 | 57 contract tests and 27 isolated MQL checks, plus targeted compilation/review. | Narrow recovery scenario, not full replay or long-duration acceptance. |
-| CP58 R5 | 116 automated cases and 229 native fixture checks recorded. | Package remained not installed in the stated acceptance record. |
-| CP58 R7 | Recovery delivered 9,379 queued records; 136 PASS of 141 recorded checks, with five obsolete architecture checks. | Obsolete checks are not passes; tick/timer targets were not met. |
-| CP59.1 | A selected database-query fixture changed from 0.223 s to 0.027 s after an index. | Isolated query measurement; live dashboard performance was not established. |
-| V1.2.23 | One fixed comparison reduced 1,800 event commits to 600 grouped commits with matching compared digests. | Synchronous I/O still produced long tails in other fixtures. |
-| V1.2.24 | Health publication changed from 0/4 to 4/4 fixtures; 187 race checks and separate 10/269 cold-start/recovery checks recorded. | The separate S8 load run failed three criteria and is retained as a failure. |
-| V1.2.26 | A 3,072-call fixture retained ENTRY/CLOSE/revision behavior; separate 8,000-packet and restart comparisons recorded. | Exact-path regressions do not establish whole-terminal latency. |
-| V1.2.26 | One frozen EXIT policy matched decision, exit time/price and excursions in 10/10 cases. | One policy only; all-policy owner-database execution remained unproven. |
+| CP58 R2 | 32 leidimo surinkimo ir 10 diegiklio sutarties patikrų; papildomi izoliuoti programų bei duomenų bandymai. | Tai kontroliuojama paketo ir integracijos patikra, ne pilnas brokerio priėmimas. |
+| CP58 R3 | 48 paketo patikros ir diegiklio bandymas laikiname kataloge. | Savininko terminalas šiuo bandymu nepakeistas. |
+| CP58 R4 | 57 sutarties ir 27 izoliuotos programos patikros bei tikslinė peržiūra. | Tai siauro atkūrimo atvejo įrodymai, ne pilna rinkos istorijos ar ilgalaikės apkrovos patikra. |
+| CP58 R5 | 116 automatinių atvejų ir 229 natyvių bandymų patikros. | Nurodytoje priėmimo ataskaitoje paketas liko neįdiegtas. |
+| CP58 R7 | Atkūrimo scenarijuje perduoti 9 379 įrašai; 136 sėkmingos patikros iš 141 įrašo. | Penkios pasenusios patikros nepriskirtos sėkmei; bendri užlaikymo tikslai nepasiekti. |
+| CP59.1 HF12 | Tikslinės būsenų, įvesties ir sąsajos regresijos. | Tyrimų programos kompiliacijoje likęs įspėjimas nepavadintas visuotinai švaria kompiliacija. |
+| V1.2.24 | 187 failų lenktynių atvejai ir atskiros 10 pradinio paruošimo bei 269 atkūrimo patikros. | Atskiras apkrovos bandymas neįvykdė trijų kriterijų ir lieka nesėkmingas. |
+| V1.2.47 | Priežiūros, perkrovimo, kvietimų tvarkos ir būsenų scenarijai. | Tikslinis pagerėjimas nepatvirtina viso gyvo terminalo laiko ribų. |
+| V1.2.48 | Istorijos ribų, pakartojimo, originalo suderinamumo ir sąsajos patikros. | Izoliuotos duomenų pataisos nėra gyvos prekybos pelningumo įrodymas. |
+| V1.2.49–V1.2.50 | Tikslinės paleidimo, langų, išsaugojimo, uždarymo ir būsenų patikros. | Bendri paleidimo laiko ir gyvos aplinkos priėmimo tikslai ne visi pasiekti. |
 
-RED/GREEN means the documented regression reproduced a failure against the relevant baseline and passed after the targeted change. Focused reviews also identified problems requiring another repair cycle, including release-receipt parsing, acknowledgement identity, shared handoff races and a combined crash/restart recovery case. These repairs are part of the recorded effort; a later scoped PASS does not erase an earlier failed integrated run.
+Kontrolinio ankstesnės versijos nesėkmingo scenarijaus ir pataisyto varianto palyginimas padeda parodyti pataisos poveikį. Jis nepanaikina ankstesnių nepraėjusių bendrų stebėjimų. Pavyzdžiui, V1.2.25 viso demonstracinio stebėjimo rezultatas išliko neigiamas; vėlesnė tikslinė sėkmė jo neperrašo atgaline data.
 
-## Latest uploaded package: V1.2.50
+## Naujausias pilnas paketas — V1.2.50
 
-The record contains **41 uploaded packages/releases**. V1.2.50 improves Radar/startup work, durable signal publication, shutdown and recovery, partial-result interpretation, historical source health and delayed macro inputs. Targeted offline checks pass; overall timing and live acceptance remain incomplete. [Extended change record](releases/v1.2.50-cp59.1-demo-candidate.md).
+[Išsamus V1.2.50 pakeitimų aprašas](releases/v1.2.50-cp59.1-demo-candidate.md) nagrinėja pirmo Radar ciklo darbą, signalų išsaugojimą, uždarymą ir atkūrimą, dalinių rezultatų interpretaciją, istorinių šaltinių sveikatą bei vėluojančius makro duomenis. Tekste atskirai nurodyta, kurios tikslinės patikros praėjo ir kurie bendri laiko tikslai liko nepasiekti.
 
-The package contains **958 deployment files**. Against V1.2.49, its canonical manifest lists 30 added, 64 changed and 0 removed files; the deployment tree has 4 added, 44 changed and 0 removed files. CRC and all 29828 manifest rows passed locally; uploaded digest and size are checked against that original.
+Pakete yra 958 diegimo failai. Palyginti su V1.2.49, pilname manifeste pridėta 30 ir pakeisti 64 failai, pašalintų nėra. Diegimo dalyje pridėti 4 ir pakeisti 44 failai. Prieš ankstesnį publikavimą patikrinta ZIP CRC ir visi 29 828 manifesto įrašai; įkelto priedo dydis bei kontrolinė suma sutikrinti su originalu. Šie skaičiai aprašo failų rinkinį, o ne naujų funkcijų, strategijų ar dirbtų valandų kiekį.
 
-Product test/build evidence is scoped in the release entry; no product installation, trading, compilation or native fixture was performed for publication. Earlier audit dates remain separate. The Git source baseline remains V1.2.26; complete new-version source is in the private ZIP. Live acceptance is a separate fact from this upload.
+Dokumentacijos sutvarkymas nepaleidžia produkto, nekompiliuoja programų ir nesuteikia naujo gyvo priėmimo. Privačios Git šaltinių atskaitos versija išlieka V1.2.26, o naujesnio pilno paketo turinys saugomas atitinkamame privačiame ZIP. Naujausia dokumentacija ir istorinis šaltinių atskaitos taškas sąmoningai įvardijami atskirai, kad jų nebūtų galima supainioti.
 
-## V1.2.26 — historical verified source baseline (2026-11-22)
+## Archyvo tikrinimo istorija ir jos ribos
 
-V1.2.26 continues V1.2.25 across recovery correctness, cost provenance, repeated serialization, Research persistence, queue service, scanner behavior, macro history and release evidence.
+2026-11-22 patikra apėmė tuo metu rekomenduotus 16 leidimų ZIP. Vėlesni paketai turi atskiras datuotas patikras. Pilno ZIP kontrolinė suma ir CRC leidžia sutikrinti išorinį failo vientisumą. Manifestas patikrina jame išvardytų vidaus failų dydžius ir sumas; jo aprėptis turi būti nurodyta atskirai.
 
-The private release comparison records **127 added / 62 changed / 0 removed files** across the full package, and **8 added / 33 changed / 0 removed files** in the deployment tree. The deployment payload contains **757 files**. These figures describe package contents, including evidence and history; they are not counts of unique features or newly written source files.
+CP58 R2 atveju vidinis manifestas apėmė 141 diegimo failą, todėl jis neįrodo tokios pačios likusio istorinio archyvo aprėpties kaip pilnas paketo manifestas. Likusiai archyvo daliai išlieka išorinio ZIP vientisumo patikra. Ši išimtis nepaslepiama bendru teiginiu, kad visi paketai tikrinti vienodu vidaus manifestu.
 
-The recorded component labels are AutoTrader **1.1.20**, Research **1.2.20** and Radar **1.0.133**. The 13-program certificate consists of five rebuilt targets and eight unchanged targets checked against parent receipts. It does not mean all 13 were freshly compiled.
+Istorinėje CP59 / V1.2.0 patikroje aptikta 13 pasenusių manifesto dydžių bei sumų įrašų po ankstesnio privatumo redagavimo. Tuomet atskirai pavadinta pataisyta kopija pakeitė tik manifestą; likusio turinio tapatybė patikrinta atskirai. Ši senesnė pakavimo pataisa nėra naujas šio dokumentacijos darbo metu perkurtas ZIP. Dabartiniai priedai išsaugomi.
 
-Additional recorded work includes:
+V1.2.47–V1.2.49 pakartotiniame audite iš GitHub iš naujo parsisiųsti visi trys ZIP ir patikrinti 89 303 manifesto įrašai, jų dokumentai bei nuorodos. Tokio rezultato negalima pervadinti nauju visos ankstesnės sistemos programinio elgesio auditu. Produkto testai ir istorinės kompiliacijos šiame dokumentų tvarkyme nekartojami.
 
-- Exact projection recovery after interruption, with conflicting or incomplete proof retained as pending.
-- Explicit unknown economic outcomes when complete size/cost evidence is unavailable.
-- Current ARM-blocking explanation separated from retained historical messages.
-- Serialization reuse only for a complete byte-identical source state; dynamic execution data is still regenerated.
-- Verified identical-payload retry reuse while preserving the mandatory first durable write.
-- Fairer new-versus-historical paper-cost service and separate waiting/unprovable/covered counts.
-- Empty-versus-missing-versus-failed scanner results and exact durable evidence before reconciling missing ready packets.
-- Dispatch-keyed replay acknowledgement and stronger release-receipt/aggregate-result checks.
+## Kas lieka atvira
 
-See the [full V1.2.26 record](README.md#release-v1-2-26-cp59-1-demo-candidate) for the detailed change history and remaining gates.
+Leidimų istorija nepatvirtina visuotinio gyvo priėmimo, garantuotos prekybos grąžos ar visų brokerio scenarijų. Vėlesni tiksliniai bandymai taip pat neįrodo visų ankstesnių strategijų ar kiekvienos galimos apkrovos. Neatliktos ilgalaikės sesijos, tinklo ir naudotojo aplinkos patikros išlaiko savo būseną tol, kol atsiranda konkretus patvirtinantis įrodymas.
 
-## What remains unproven
+Negalima iš failų ar katalogo įrašų skaičiaus nustatyti unikalių naujų strategijų, bendro darbo valandų kiekio ar asmeninio indėlio kiekviename istoriniame šaltinyje. Dokumentacija parodo įrašytą darbą: integravimą, tyrimą, pataisų ciklus, peržiūrą ir patikrų ribas. Ji neturi papildyti istorijos patraukliais, bet nepatvirtintais skaičiais.
 
-The latest package is a DEMO candidate. Its recorded state is release_ready=false, deployment_authorized=false and trading_arm_enabled=false. One-hour post-install acceptance, whole-system performance, full TOP sweep, complete EXIT parity and full-day health are not established by the release record.
+## Viešo ir privataus aprašo riba
 
-The V1.2.25 integrated observation was NOT_PASS. EA1 copy maximum was 144.417 ms, EA1 timer maximum 2,555.612 ms, EA2 p95 upper 215–230 ms, EA2 maximum 946.537–958.288 ms, and TOP work 843,250 ms. Subsequent targeted repairs do not retroactively turn that observation into a pass.
+Viešai pateikiami išsamūs problemų, pakeisto elgesio, tikrinimo apimties ir likusių klausimų paaiškinimai. Pilni ZIP, kodas, vykdomieji failai, prisijungimo duomenys, sąskaitų tapatybės, privatūs failų keliai, strategijų formulės ir pirminiai privatūs žurnalai neviešinami. Tikslūs realizavimo mechanizmai paliekami privačiame leidimo apraše bei jo įrodymuose.
 
-The work is documented as software engineering and controlled verification. No verified weekly profitability, guaranteed trading return, completed LIVE authorization, invented working-hour total or inferred personal commit authorship is claimed.
+Dokumentacijos kalba ir forma gali būti taisoma, tačiau tai savaime neištrina senesnių Git kopijų. Dabartinės viešos istorijos įrašai naudoja GitHub „noreply“ adresą. Senų kopijų pašalinimas iš GitHub saugomų rodinių yra atskiras klausimas; teksto pataisa nepateikiama kaip visų ankstesnių kopijų panaikinimas.
 
-## Independent archive check — 2026-11-22
-
-The historical 2026-11-22 review covered **all 16 release ZIPs recommended at that time**. The six newer packages have separate 2026-11-29 local verification evidence. Every downloaded canonical archive matched its GitHub SHA-256 and size, and every ZIP CRC check passed. Checksum sidecars were compared where available. Fifteen full-package manifests passed. CP58 R2 uses a separate deployment manifest: all 141 deployment files passed; its other 1,570 archive files are outside that manifest's coverage, with the outer ZIP digest and CRC still verified.
-
-| Release | Archive bytes | Manifest scope | Verified manifest entries |
-|---|---:|---|---:|
-| v1.2.26-cp59.1-demo-candidate | 461519154 | Full package | 28346 |
-| v1.2.25-cp59.1-demo-candidate | 460993790 | Full package | 28219 |
-| v1.2.24-cp59.1-demo-candidate | 459705291 | Full package | 27809 |
-| v1.2.23-cp59.1-demo-candidate | 459470721 | Full package | 27748 |
-| v1.2.1-cp59.1-hf12 | 425054565 | Full package | 25918 |
-| v1.2.1-cp59.1 | 424286543 | Full package | 25808 |
-| v1.2.0-cp59-bo1.0 | 396000568 | Full package | 25718 |
-| v1.1.118-cp58-r8.1 | 325734732 | Full package | 24461 |
-| v1.1.118-cp58-r8-hotfix1 | 147249203 | Full package | 22407 |
-| v1.1.118-cp58-r8 | 145517004 | Full package | 22192 |
-| v1.1.118-cp58-r7 | 132487368 | Full package | 20801 |
-| v1.1.118-cp58-r6 | 136185769 | Full package | 20562 |
-| v1.1.118-cp58-r5 | 68103810 | Full package | 6405 |
-| v1.1.118-cp58-r4 | 60105267 | Full package | 6153 |
-| v1.1.118-cp58-r3 | 53315423 | Full package | 6076 |
-| v1.1.118-cp58-r2 | 32281537 | Deployment only | 141 |
-
-These are per-archive verification records. Historical material can be repeated across packages; the figures are not counts of unique new source files, features, development hours or functional tests.
-
-### A packaging defect detected and corrected
-
-The initial CP59 / V1.2.0 distribution passed its outer digest and CRC checks but failed 13 root-manifest size/hash rows. Its release record documented an earlier privacy redaction of 13 historical documents; their manifest metadata had not followed those changes.
-
-A separately named corrected distribution updates only MANIFEST.json. All **25,718 non-manifest file contents**, including all **675 deployment files**, are byte-identical to the previous redacted copy. The corrected ZIP and its checksum pass validation. The original redacted distribution remains private and unchanged, and the release index now explicitly distinguishes the recommended canonical ZIP from retained earlier copies. No component version, strategy code or acceptance state was changed.
-
-The failed original audit and its correction evidence remain recorded. This is an example of verification identifying and fixing delivery metadata, rather than relabeling a failing result as a pass.
-
-### Current source baseline and verification limits
-
-A private Git baseline preserves **694 unchanged MQL5 source files** from the verified V1.2.26 deployment tree. This creates a current point for subsequent code comparison; it does not reconstruct missing historical commits or publish project code.
-
-No package programs or installers were run for the archive checks. Historical compilation and MT5 acceptance tests were not rerun. Nested historical ZIPs were not independently expanded or executed, unavailable original unredacted archives were not newly compared, and the audit is not a guarantee that every possible secret has been detected.
-
-## Public documentation policy
-
-The public record intentionally includes substantial technical detail about development, changes, recovery and measured behavior. Project source code, binaries, ZIP packages, credentials, account identifiers, private paths and raw private logs remain excluded.
-
-Descriptions are curated from release evidence. An old public revision can remain accessible in Git history even after the current wording changes; the current documentation does not claim that an edit erases prior disclosure. Historical DEMO figures must not be treated as a validated current-week performance statement.
-
-This overview and the detailed changelog describe the currently documented releases. Future completeness requires that each new package receives its own evidence-backed private and public update.
-
-[Return to all release entries](README.md#version-and-release-navigation).
+[Visų leidimų lietuviška rodyklė](README.md#leidimų-istorija).

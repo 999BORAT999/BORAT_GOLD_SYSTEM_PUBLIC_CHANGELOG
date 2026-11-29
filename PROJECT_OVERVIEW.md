@@ -26,7 +26,7 @@ V1.2.32 adds historical-query efficiency, checked quotation-history continuation
 
 V1.2.33 addresses historical quotation-write overhead, repeated durable signal-state updates and controlled fault/recovery validation. [Detailed V1.2.33 record](releases/v1.2.33-cp59.1-demo-candidate.md). Demonstration acceptance remains pending.
 
-The public changelog contains a separate entry for each of the 24 published private releases. The gaps between published version numbers are not filled with invented milestones.
+The public changelog contains a separate entry for each of the 25 published private releases. The gaps between published version numbers are not filled with invented milestones.
 
 ## Reliability work that is easy to miss in a feature list
 
@@ -69,15 +69,13 @@ The figures below retain their original scenario boundaries. They are not added 
 
 RED/GREEN means the documented regression reproduced a failure against the relevant baseline and passed after the targeted change. Focused reviews also identified problems requiring another repair cycle, including release-receipt parsing, acknowledgement identity, shared handoff races and a combined crash/restart recovery case. These repairs are part of the recorded effort; a later scoped PASS does not erase an earlier failed integrated run.
 
-## Latest uploaded package: V1.2.33
+## Latest uploaded package: V1.2.34
 
-The current release record contains **24 uploaded packages/releases**, ending with V1.2.33. Separate detailed public entries exist for V1.2.32 and V1.2.33. The V1.2.31 historical entry continues to describe page-first GAP work, RAW progress and UI creation acknowledgement; those results are not relabeled as V1.2.32 or V1.2.33.
+The current record contains **25 uploaded packages/releases**. V1.2.34 addresses periodic state-save queue pressure, historical quotation reading, focused tick-path work and clearer latency diagnostics. [Detailed V1.2.34 record](releases/v1.2.34-cp59.1-demo-candidate.md).
 
-V1.2.33 has **931 deployment files**. Its package labels include AutoTrader V1.1.23, main host V1.2.28, Research 1.2.27, Radar V1.0.137, Brain Office 1.0.21 and installer 1.2.33. Against V1.2.32, its manifest-listed package has 37 added, 36 changed and 0 removed files; the deployment tree has 0 added, 19 changed and 0 removed files.
+The package has **934 deployment files**. Its labels include AutoTrader V1.1.23, main host V1.2.29, Research 1.2.28, Radar V1.0.137, Brain Office 1.0.21, History Reader 1.0.2 and installer 1.2.34. Against V1.2.33, 49 package files were added, 36 changed and 0 removed; the deployment tree has 3 added, 19 changed and 0 removed files.
 
-The new package addresses historical quotation-write overhead and repeated durable signal-state writes, with controlled fault/recovery and parity evidence. Its original ZIP was checked locally by CRC and all 29,293 canonical manifest rows; the uploaded asset digest and size are checked against that local archive. These checks are distinct from the six earlier package checks and the historical sixteen-package audit, whose dates and scope remain unchanged.
-
-The private Git source baseline remains V1.2.26. Product builds, native tests and live acceptance were not rerun for this publication. V1.2.33 records LIVE_HOTFIX_NOT_MEASURED and remains a DEMO candidate. [Read the complete V1.2.33 change record](releases/v1.2.33-cp59.1-demo-candidate.md).
+The original ZIP passed CRC and all 29,342 canonical manifest rows. The uploaded digest and size are verified against that local archive. Earlier audit dates and scopes remain separate. The Git source baseline stays V1.2.26. Product builds, isolated native tests and live acceptance were not rerun for publication. This remains a DEMO candidate with LIVE_HOTFIX_NOT_MEASURED; queue behavior, reader workload and total live callback latency require new measurement.
 
 ## V1.2.26 — historical verified source baseline (2026-11-22)
 

@@ -2,7 +2,7 @@
 
 A detailed development record of a private MetaTrader 5 software project: BORAT Radar, AutoTrader, Research Bot Centrum and Brain Office. This record documents engineering work, package revisions, fixes, measured regressions, review findings and remaining acceptance work.
 
-**Latest uploaded package: CP59.1 V1.2.35 — DEMO hotfix candidate.** The package records release_ready=false, deployment_authorized=false, trading_arm_enabled=false and LIVE_HOTFIX_NOT_MEASURED. This is package metadata, not a new observation of the current terminal. Newest package, publication status and completed runtime acceptance are separate facts.
+**Latest uploaded package: CP59.1 V1.2.36 — DEMO hotfix candidate.** The package records release_ready=false, deployment_authorized=false, trading_arm_enabled=false and LIVE_HOTFIX_NOT_MEASURED. This is package metadata, not a new observation of the current terminal. Newest package, publication status and completed runtime acceptance are separate facts.
 
 The source code, executable packages, private audit logs and distribution downloads remain private. Public technical descriptions, module identifiers, recovery mechanisms, scoped test results and performance measurements are intentionally retained. Credentials, account identifiers, private paths and private repository links are excluded.
 
@@ -31,16 +31,17 @@ The audit found a real CP59 / V1.2.0 packaging issue: 13 historical-document siz
 
 This is archive maintenance, not a new software/strategy version, compilation, terminal installation, runtime acceptance or profitability result. No package code or installer was executed for these checks. The full failed initial audit is retained privately alongside the correction evidence; a later PASS does not erase the detected issue.
 
-## Naujas leidimas — V1.2.35
+## Naujas leidimas — V1.2.36
 
-[Visas išsamus V1.2.35 aprašas](releases/v1.2.35-cp59.1-demo-candidate.md). Kalendoriaus aprėptis, naujo signalo vertinimas po patvirtinto atmetimo ir AutoTrader būsenos paaiškinimai. DEMO kandidatas; gyvas priėmimas dar nepatvirtintas.
+[Visas išplėstas V1.2.36 aprašas – 16 teminių dalių](releases/v1.2.36-cp59.1-demo-candidate.md). Simuliuotų ciklų tęstinumas ir atkūrimas, istorinio nežinomo neto išlaikymas, kaštų ir AutoTrader būsenų paaiškinimai. Aprašytos ankstesnės problemos, naujas elgesys, neigiami scenarijai, įrodymai ir atviri klausimai. DEMO kandidatas; gyvas priėmimas dar nepatvirtintas.
 
 ## Version and release navigation
 
-All **26 currently published private release records** have a corresponding public entry below. This count does not imply that every intermediate working version was published. System versions, CP milestones, package revisions, hotfix labels and component versions identify different layers; R2–R8.1 are not automatically new strategy versions.
+All **27 currently published private release records** have a corresponding public entry below. This count does not imply that every intermediate working version was published. System versions, CP milestones, package revisions, hotfix labels and component versions identify different layers; R2–R8.1 are not automatically new strategy versions.
 
 | Release identifier | Main documented work |
 |---|---|
+| [v1.2.36-cp59.1-demo-candidate](releases/v1.2.36-cp59.1-demo-candidate.md) | Simuliuotų ciklų tęstinumas ir atkūrimas, istorinio nežinomo neto išlaikymas, kaštų ir AutoTrader būsenų paaiškinimai. |
 | [v1.2.35-cp59.1-demo-candidate](releases/v1.2.35-cp59.1-demo-candidate.md) | Kalendoriaus aprėptis, naujo signalo vertinimas po patvirtinto atmetimo ir AutoTrader būsenos paaiškinimai. |
 | [v1.2.34-cp59.1-demo-candidate](releases/v1.2.34-cp59.1-demo-candidate.md) | Būsenos išsaugojimo eilė, istorijos skaitymas, kotiruotės ciklo ir diagnostikos pataisos. |
 | [v1.2.33-cp59.1-demo-candidate](releases/v1.2.33-cp59.1-demo-candidate.md) | Kotiruočių istorijos įrašymas, pakartotinių būsenos rašymų mažinimas ir atkūrimo patikros. |

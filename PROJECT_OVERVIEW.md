@@ -2,7 +2,7 @@
 
 Ši apžvalga paaiškina BORAT GOLD SYSTEM kūrimo, integravimo, taisymo ir tikrinimo darbus pagal išsaugotus leidimų aprašus bei jų įrodymus. Ji apima Radar, AutoTrader, Research Bot Centrum ir nuo CP59 atsiradusį Brain Office. Tai dokumentuota programinės įrangos raida: atskirai aprašomi įgyvendinti pakeitimai, izoliuoti bandymai, nustatytos problemos ir dar neatliktas gyvas priėmimas.
 
-Istorijoje yra **45 paskelbti privatūs leidimai**, o naujausias pilnas paketas yra **V1.2.50**. Kiekvienam leidimui pateikiamas atskiras išsamus lietuviškas viešas įrašas. Privačioje pusėje saugomas pilnas paketas, jo kontrolinės sumos, išsamesnė techninė analizė ir pirminiai įrodymai. Versijų numerių tarpai neužpildomi išgalvotais leidimais: aprašoma tai, kas iš tikrųjų paskelbta.
+Istorijoje yra **46 paskelbti privatūs leidimai**, o naujausias pilnas paketas yra **V1.2.50**. Kiekvienam leidimui pateikiamas atskiras išsamus lietuviškas viešas įrašas. Privačioje pusėje saugomas pilnas paketas, jo kontrolinės sumos, išsamesnė techninė analizė ir pirminiai įrodymai. Versijų numerių tarpai neužpildomi išgalvotais leidimais: aprašoma tai, kas iš tikrųjų paskelbta.
 
 ## Projekto paskirtis ir atsakomybės
 
@@ -75,13 +75,13 @@ Atsarginės kopijos ir atkūrimo kvitai taip pat vertinami pagal faktinę apimt�
 
 Kontrolinio ankstesnės versijos nesėkmingo scenarijaus ir pataisyto varianto palyginimas padeda parodyti pataisos poveikį. Jis nepanaikina ankstesnių nepraėjusių bendrų stebėjimų. Pavyzdžiui, V1.2.25 viso demonstracinio stebėjimo rezultatas išliko neigiamas; vėlesnė tikslinė sėkmė jo neperrašo atgaline data.
 
-## Naujausias pilnas paketas — V1.2.54
+## Naujausias pilnas paketas — V1.2.55
 
-V1.2.54 suderina savininko aktyvių ir deaktyvuotų tapatybių sąrašą su registru bei Brain Office katalogu, papildo trūkstamas registracijas ir išsaugo aktyvioms tapatybėms reikalingą senąją bei Radar istoriją. Valymas, klaidos atšaukimas, tęsimas ir sutankinimas patikrinti izoliuotai. Nauja registracija dar nereiškia EA1 vykdymo: adapterio apribojimas išlieka, o visas gyvas priėmimas ataskaitos metu nebuvo patvirtintas.
+V1.2.55 demonstracinis paketas pirmiausia aptarnauja Brain Office užklausas, leidžia lygiagrečius talpyklos atsakymus ir išlaiko paskelbtus duomenis foninio TOP bei valymo metu. Tikslinama uždarytos rinkos būsena ir dienos suvestinės. Izoliuotos EXIT bei seno AutoTrader įrašo patikros praėjo, tačiau gyvas priėmimas ir VACUUM lieka neatlikti; nauji EA1 adapteriai atidėti V1.2.56.
 
-[Išsamus leidimo įrašas](releases/v1.2.54-cp59.1-demo-candidate.md) atskiria atliktas pataisas, tikslinius bandymus ir likusius priėmimo apribojimus.
+[Išsamus leidimo įrašas](releases/v1.2.55-cp59.1-demo-candidate.md) atskiria atliktas pataisas, tikslinius bandymus ir likusius priėmimo apribojimus.
 
-Pakete yra 964 diegimo failai. Palyginti su V1.2.53, pilname manifeste pridėta 60, pakeista 404 ir pašalinta 0 failų; diegimo dalyje atitinkamai 5, 45 ir 0. Patikrinta ZIP CRC ir visi 29969 manifesto įrašai. Šie skaičiai apibūdina failų rinkinį, ne funkcijų ar darbo valandų kiekį.
+Pakete yra 964 diegimo failai. Palyginti su V1.2.54, pilname manifeste pridėta 28, pakeista 57 ir pašalinta 0 failų; diegimo dalyje atitinkamai 0, 34 ir 0. Patikrinta ZIP CRC ir visi 29997 manifesto įrašai. Šie skaičiai apibūdina failų rinkinį, ne funkcijų ar darbo valandų kiekį.
 
 Paskelbimo metu produktas nediegiamas ir jo istoriniai testai nekartojami. Git šaltinių atskaita išlieka V1.2.26, pilnas naujos versijos turinys yra privačiame ZIP.
 

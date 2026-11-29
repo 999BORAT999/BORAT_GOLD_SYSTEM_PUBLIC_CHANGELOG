@@ -69,11 +69,11 @@ The figures below retain their original scenario boundaries. They are not added 
 
 RED/GREEN means the documented regression reproduced a failure against the relevant baseline and passed after the targeted change. Focused reviews also identified problems requiring another repair cycle, including release-receipt parsing, acknowledgement identity, shared handoff races and a combined crash/restart recovery case. These repairs are part of the recorded effort; a later scoped PASS does not erase an earlier failed integrated run.
 
-## Latest uploaded package: V1.2.49
+## Latest uploaded package: V1.2.50
 
-The record contains **40 uploaded packages/releases**. V1.2.49 improves Lite rendering, startup work, helper chart admission, history purge responsiveness and closed-session Shadow statuses. Targeted checks pass, but overall startup timing acceptance is explicitly incomplete. [Extended change record](releases/v1.2.49-cp59.1-demo-candidate.md).
+The record contains **41 uploaded packages/releases**. V1.2.50 improves Radar/startup work, durable signal publication, shutdown and recovery, partial-result interpretation, historical source health and delayed macro inputs. Targeted offline checks pass; overall timing and live acceptance remain incomplete. [Extended change record](releases/v1.2.50-cp59.1-demo-candidate.md).
 
-The package contains **954 deployment files**. Against V1.2.48, its canonical manifest lists 30 added, 54 changed and 0 removed files; the deployment tree has 4 added, 34 changed and 0 removed files. CRC and all 29798 manifest rows passed locally; uploaded digest and size are checked against that original.
+The package contains **958 deployment files**. Against V1.2.49, its canonical manifest lists 30 added, 64 changed and 0 removed files; the deployment tree has 4 added, 44 changed and 0 removed files. CRC and all 29828 manifest rows passed locally; uploaded digest and size are checked against that original.
 
 Product test/build evidence is scoped in the release entry; no product installation, trading, compilation or native fixture was performed for publication. Earlier audit dates remain separate. The Git source baseline remains V1.2.26; complete new-version source is in the private ZIP. Live acceptance is a separate fact from this upload.
 

@@ -2,7 +2,7 @@
 
 A detailed development record of a private MetaTrader 5 software project: BORAT Radar, AutoTrader, Research Bot Centrum and Brain Office. This record documents engineering work, package revisions, fixes, measured regressions, review findings and remaining acceptance work.
 
-**Latest uploaded package: CP59.1 V1.2.49 — DEMO hotfix candidate.** The package records release_ready=false, deployment_authorized=false, trading_arm_enabled=false and LIVE_HOTFIX_NOT_MEASURED. This is package metadata, not a new observation of the current terminal. Newest package, publication status and completed runtime acceptance are separate facts.
+**Latest uploaded package: CP59.1 V1.2.50 — DEMO hotfix candidate.** The package records release_ready=false, deployment_authorized=false, trading_arm_enabled=false and LIVE_HOTFIX_NOT_MEASURED. This is package metadata, not a new observation of the current terminal. Newest package, publication status and completed runtime acceptance are separate facts.
 
 The source code, executable packages, private audit logs and distribution downloads remain private. Public technical descriptions, module identifiers, recovery mechanisms, scoped test results and performance measurements are intentionally retained. Credentials, account identifiers, private paths and private repository links are excluded.
 
@@ -31,9 +31,9 @@ The audit found a real CP59 / V1.2.0 packaging issue: 13 historical-document siz
 
 This is archive maintenance, not a new software/strategy version, compilation, terminal installation, runtime acceptance or profitability result. No package code or installer was executed for these checks. The full failed initial audit is retained privately alongside the correction evidence; a later PASS does not erase the detected issue.
 
-## Naujas leidimas — V1.2.49
+## Naujas leidimas — V1.2.50
 
-[Išsamus V1.2.49 aprašas: kas sutvarkyta, bandymai ir ribos](releases/v1.2.49-cp59.1-demo-candidate.md). Supaprastinto Radar vaizdo, paleidimo darbų, pagalbinių grafikų, istorijos valymo ir uždarytos sesijos demonstracinių būsenų pataisos; bendro paleidimo laiko tikslai dar nepasiekti.
+[Išsamus V1.2.50 aprašas: kas sutvarkyta, bandymai ir ribos](releases/v1.2.50-cp59.1-demo-candidate.md). Radar ir signalų paleidimo darbo, saugaus uždarymo bei atkūrimo, dalinių demonstracinių rezultatų, istorinių šaltinių sveikatos ir makro duomenų laukimo pataisos; bendri laiko tikslai dar ne visi pasiekti.
 
 ## Version and release navigation
 
@@ -41,6 +41,7 @@ All **28 currently published private release records** have a corresponding publ
 
 | Release identifier | Main documented work |
 |---|---|
+| [v1.2.50-cp59.1-demo-candidate](releases/v1.2.50-cp59.1-demo-candidate.md) | Radar ir signalų paleidimo darbo, saugaus uždarymo bei atkūrimo, dalinių demonstracinių rezultatų, istorinių šaltinių sveikatos ir makro duomenų laukimo pataisos; bendri laiko tikslai dar ne visi pasiekti. |
 | [v1.2.49-cp59.1-demo-candidate](releases/v1.2.49-cp59.1-demo-candidate.md) | Supaprastinto Radar vaizdo, paleidimo darbų, pagalbinių grafikų, istorijos valymo ir uždarytos sesijos demonstracinių būsenų pataisos; bendro paleidimo laiko tikslai dar nepasiekti. |
 | [v1.2.48-cp59.1-demo-candidate](releases/v1.2.48-cp59.1-demo-candidate.md) | Tyrimo istorijos ir brokerio taškų duomenų taisymas, istorinio boto suderinamumas su originalu, dviejų savininko variantų paleidimas ir valdymo langų pataisos. |
 | [v1.2.47-cp59.1-demo-candidate](releases/v1.2.47-cp59.1-demo-candidate.md) | Trumpesnis istorinių priežiūros darbų vykdymas, tęsinys po perkrovimo ir teisingesnė sveikatos būsena uždarytos rinkos paleidime. |

@@ -2,7 +2,7 @@
 
 A detailed development record of a private MetaTrader 5 software project: BORAT Radar, AutoTrader, Research Bot Centrum and Brain Office. This record documents engineering work, package revisions, fixes, measured regressions, review findings and remaining acceptance work.
 
-**Latest uploaded package: CP59.1 V1.2.41 — DEMO hotfix candidate.** The package records release_ready=false, deployment_authorized=false, trading_arm_enabled=false and LIVE_HOTFIX_NOT_MEASURED. This is package metadata, not a new observation of the current terminal. Newest package, publication status and completed runtime acceptance are separate facts.
+**Latest uploaded package: CP59.1 V1.2.42 — DEMO hotfix candidate.** The package records release_ready=false, deployment_authorized=false, trading_arm_enabled=false and LIVE_HOTFIX_NOT_MEASURED. This is package metadata, not a new observation of the current terminal. Newest package, publication status and completed runtime acceptance are separate facts.
 
 The source code, executable packages, private audit logs and distribution downloads remain private. Public technical descriptions, module identifiers, recovery mechanisms, scoped test results and performance measurements are intentionally retained. Credentials, account identifiers, private paths and private repository links are excluded.
 
@@ -31,9 +31,9 @@ The audit found a real CP59 / V1.2.0 packaging issue: 13 historical-document siz
 
 This is archive maintenance, not a new software/strategy version, compilation, terminal installation, runtime acceptance or profitability result. No package code or installer was executed for these checks. The full failed initial audit is retained privately alongside the correction evidence; a later PASS does not erase the detected issue.
 
-## Naujas leidimas — V1.2.41
+## Naujas leidimas — V1.2.42
 
-[Išsamus V1.2.41 aprašas: kas sutvarkyta, bandymai ir ribos](releases/v1.2.41-cp59.1-demo-candidate.md). Brokerio trailing užklausų ribojimas, EA1 veikimo suvestinės, patikimos neveiklumo ataskaitos ir apsaugotas sistemos laikinųjų kopijų valymas.
+[Išsamus V1.2.42 aprašas: kas sutvarkyta, bandymai ir ribos](releases/v1.2.42-cp59.1-demo-candidate.md). Istorinių neįvertinamų įrašų užbaigimas, dalinių ciklų atkūrimas, Brain Office projekcijos ir bendras brokerio sesijų vertinimas.
 
 ## Version and release navigation
 
@@ -41,6 +41,7 @@ All **28 currently published private release records** have a corresponding publ
 
 | Release identifier | Main documented work |
 |---|---|
+| [v1.2.42-cp59.1-demo-candidate](releases/v1.2.42-cp59.1-demo-candidate.md) | Istorinių neįvertinamų įrašų užbaigimas, dalinių ciklų atkūrimas, Brain Office projekcijos ir bendras brokerio sesijų vertinimas. |
 | [v1.2.41-cp59.1-demo-candidate](releases/v1.2.41-cp59.1-demo-candidate.md) | Brokerio trailing užklausų ribojimas, EA1 veikimo suvestinės, patikimos neveiklumo ataskaitos ir apsaugotas sistemos laikinųjų kopijų valymas. |
 | [v1.2.40-cp59.1-demo-candidate](releases/v1.2.40-cp59.1-demo-candidate.md) | Signalų originalų apsauga archyvuojant, patvarus atkūrimo užbaigimas po perkrovimo, dokumentų ir diegimo tikrintuvo pataisos bei plati regresija. |
 | [v1.2.39-cp59.1-demo-candidate](releases/v1.2.39-cp59.1-demo-candidate.md) | Tikrų signalų pirmenybė Research eilėje, uždelsimo atmetimų ir patvirtinimų pajėgumo pataisos bei izoliuotas istorinių originalų atkūrimas. |

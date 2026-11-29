@@ -69,15 +69,13 @@ The figures below retain their original scenario boundaries. They are not added 
 
 RED/GREEN means the documented regression reproduced a failure against the relevant baseline and passed after the targeted change. Focused reviews also identified problems requiring another repair cycle, including release-receipt parsing, acknowledgement identity, shared handoff races and a combined crash/restart recovery case. These repairs are part of the recorded effort; a later scoped PASS does not erase an earlier failed integrated run.
 
-## Latest uploaded package: V1.2.38
+## Latest uploaded package: V1.2.39
 
-The record contains **29 uploaded packages/releases**. V1.2.38 repairs UI-window connection lifecycle and frame acknowledgement handling, and distinguishes shared writer-gate unavailability from individual checkpoint write failures at shutdown. [Extended record: what was fixed, 16 sections](releases/v1.2.38-cp59.1-demo-candidate.md).
+The record contains **30 uploaded packages/releases**. V1.2.39 prioritizes real signal facts over stale no-signal work, separates acknowledgement capacity and records scoped historical replay evidence without importing production data. [Extended change record](releases/v1.2.39-cp59.1-demo-candidate.md).
 
-The package has **939 deployment files**. Labels include AutoTrader V1.1.27, host/TG Secure 1.2.32, Research 1.2.31, Radar V1.0.138, Brain Office 1.0.21, popup 1.2.25 and installer 1.2.38. Against V1.2.37, 33 package files were added, 41 changed and 0 removed; the deployment tree has 0 added, 23 changed and 0 removed files.
+The package contains **939 deployment files**. Against V1.2.38, its canonical manifest lists 36 added, 38 changed and 0 removed files; the deployment tree has 0 added, 20 changed and 0 removed files. CRC and all 29514 manifest rows passed locally; uploaded digest and size are checked against that original.
 
-CRC and all 29,478 canonical manifest rows passed. Product evidence includes 9 UI lifecycle and 6 checkpoint/shutdown scenarios, plus 22 macro and 16 DATA inherited regression checks. Build provenance covers 16 executables: 1 final fresh build, 11 matching earlier V1.2.38 builds and 4 parent artifacts. All reports list 0 errors and 0 warnings. Radar's version increase reflects its shared entry source; the ten rule fingerprints still match the parent.
-
-A timed-out frame is not declared painted, a blocked writer gate is not declared a successful save, and an injected single-bot write fault remains a fault. The second historical disconnect cause remains unrecorded. Offline fixtures do not establish full live acceptance. Earlier audit scopes stay separate and the Git source baseline remains V1.2.26. Product execution, installation, compilation and fixtures were not repeated for publication. V1.2.38 remains a DEMO candidate with LIVE_HOTFIX_NOT_MEASURED.
+Product test/build evidence is scoped in the release entry; no product installation, trading, compilation or native fixture was performed for publication. Earlier audit dates remain separate. The Git source baseline remains V1.2.26; complete new-version source is in the private ZIP. Live acceptance is a separate fact from this upload.
 
 ## V1.2.26 — historical verified source baseline (2026-11-22)
 

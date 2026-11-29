@@ -2,7 +2,7 @@
 
 A detailed development record of a private MetaTrader 5 software project: BORAT Radar, AutoTrader, Research Bot Centrum and Brain Office. This record documents engineering work, package revisions, fixes, measured regressions, review findings and remaining acceptance work.
 
-**Latest uploaded package: CP59.1 V1.2.44 — DEMO hotfix candidate.** The package records release_ready=false, deployment_authorized=false, trading_arm_enabled=false and LIVE_HOTFIX_NOT_MEASURED. This is package metadata, not a new observation of the current terminal. Newest package, publication status and completed runtime acceptance are separate facts.
+**Latest uploaded package: CP59.1 V1.2.45 — DEMO hotfix candidate.** The package records release_ready=false, deployment_authorized=false, trading_arm_enabled=false and LIVE_HOTFIX_NOT_MEASURED. This is package metadata, not a new observation of the current terminal. Newest package, publication status and completed runtime acceptance are separate facts.
 
 The source code, executable packages, private audit logs and distribution downloads remain private. Public technical descriptions, module identifiers, recovery mechanisms, scoped test results and performance measurements are intentionally retained. Credentials, account identifiers, private paths and private repository links are excluded.
 
@@ -31,9 +31,9 @@ The audit found a real CP59 / V1.2.0 packaging issue: 13 historical-document siz
 
 This is archive maintenance, not a new software/strategy version, compilation, terminal installation, runtime acceptance or profitability result. No package code or installer was executed for these checks. The full failed initial audit is retained privately alongside the correction evidence; a later PASS does not erase the detected issue.
 
-## Naujas leidimas — V1.2.44
+## Naujas leidimas — V1.2.45
 
-[Išsamus V1.2.44 aprašas: kas sutvarkyta, bandymai ir ribos](releases/v1.2.44-cp59.1-demo-candidate.md). Pagalbinių grafikų pakartotinis naudojimas, patvirtintų tuščių dublikatų atpažinimas ir rankinių bei savininko papildytų grafikų išsaugojimas.
+[Išsamus V1.2.45 aprašas: kas sutvarkyta, bandymai ir ribos](releases/v1.2.45-cp59.1-demo-candidate.md). Prisegtos rinkos būsenos tęstinumas, uždarytos rinkos paaiškinimai, pagalbinio rašytojo paleidimo pakartojimas ir atskira sistemos atmetimų istorija.
 
 ## Version and release navigation
 
@@ -41,6 +41,7 @@ All **28 currently published private release records** have a corresponding publ
 
 | Release identifier | Main documented work |
 |---|---|
+| [v1.2.45-cp59.1-demo-candidate](releases/v1.2.45-cp59.1-demo-candidate.md) | Prisegtos rinkos būsenos tęstinumas, uždarytos rinkos paaiškinimai, pagalbinio rašytojo paleidimo pakartojimas ir atskira sistemos atmetimų istorija. |
 | [v1.2.44-cp59.1-demo-candidate](releases/v1.2.44-cp59.1-demo-candidate.md) | Pagalbinių grafikų pakartotinis naudojimas, patvirtintų tuščių dublikatų atpažinimas ir rankinių bei savininko papildytų grafikų išsaugojimas. |
 | [v1.2.43-cp59.1-demo-candidate](releases/v1.2.43-cp59.1-demo-candidate.md) | Ekspertų struktūros, paleidimo kelių, profilio ir diegimo instrukcijų suderinimas bei atskira DLL ir prekybos leidimų patikra. |
 | [v1.2.42-cp59.1-demo-candidate](releases/v1.2.42-cp59.1-demo-candidate.md) | Istorinių neįvertinamų įrašų užbaigimas, dalinių ciklų atkūrimas, Brain Office projekcijos ir bendras brokerio sesijų vertinimas. |

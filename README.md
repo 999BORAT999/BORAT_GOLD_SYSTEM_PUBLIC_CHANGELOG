@@ -2,11 +2,11 @@
 
 Čia aprašomi privataus MetaTrader 5 projekto BORAT Radar, AutoTrader, Research Bot Centrum ir Brain Office kūrimo, integravimo, taisymo bei tikrinimo darbai. Viešai pateikiama, kas pasikeitė, kodėl reikėjo pataisos, ką parodė bandymai ir kokie klausimai liko atviri. Pilni paketai bei realizavimo įrodymai saugomi privačiai.
 
-## Naujausias pilnas paketas — V1.2.52
+## Naujausias pilnas paketas — V1.2.53
 
-Istorijoje yra **43 paskelbti privatūs leidimai**. V1.2.52 parengtas savaitės demonstraciniam bandymui: pataisytas paleidimas, išsaugotos eilės tęstinumas, istorijos skaitymas, pagalbinių komponentų pradžia ir uždarytos sesijos darbų paskirstymas. Tikslinės izoliuotos patikros turi apibrėžtus rezultatus, tačiau bendras integruoto našumo kriterijus nepraėjo. Gyvas V1.2.52 priėmimas ir viso duomenų bazės failo patikra nepatvirtinti.
+Istorijoje yra **44 paskelbti privatūs leidimai**. V1.2.53 tikslina pagalbinio išsaugojimo darbą ramybės ir apkrovos metu, išlaiko jau gautą galutinio rezultato patvirtinimą anksčiau atsijungus pagalbiniam komponentui ir mažina perteklines kalendoriaus užklausas uždarytoje rinkoje. Tikslinės patikros praėjo, tačiau integruotas rezultatas liko dalinis: bendro MT5 procesoriaus apkrovos pagerėjimo matavimai neparodė. Gyvas brokerio atsidarymas ir reali pozicija šios versijos bandymuose nepatvirtinti.
 
-[Išsamus V1.2.52 aprašas](releases/v1.2.52-cp59.1-demo-candidate.md). Gyvas priėmimas vertinamas atskirai nuo šio paskelbimo.
+[Išsamus V1.2.53 aprašas](releases/v1.2.53-cp59.1-demo-candidate.md). Gyvas priėmimas vertinamas atskirai nuo šio paskelbimo.
 
 ## Kaip skaityti šią istoriją
 
@@ -44,6 +44,7 @@ Aprašai išplėsti tiek, kiek leidžia tikri šaltiniai. Siauro diegiklio ar pa
 
 | Leidimo žyma | Dokumentuoti darbai | Išsamus aprašas |
 |---|---|---|
+| `v1.2.53-cp59.1-demo-candidate` | V1.2.53: išsaugojimo darbo, patvirtinto rezultato išlaikymo uždarant ir uždarytos sesijos kalendoriaus pataisos; bendras MT5 CPU pagerėjimas nepatvirtintas. | [Skaityti](releases/v1.2.53-cp59.1-demo-candidate.md) |
 | `v1.2.52-cp59.1-demo-candidate` | V1.2.52 CP59.1 parengtas savaitės DEMO kandidatas su paleidimo, išsaugotos eilės, istorijos skaitymo ir darbų paskirstymo pataisomis. Izoliuotos patikros dokumentuotos, tačiau bendras našumo kriterijus nepraėjo ir gyvas demonstracinis priėmimas neatliktas. | [Skaityti](releases/v1.2.52-cp59.1-demo-candidate.md) |
 | `v1.2.51-cp59.1-demo-candidate` | V1.2.51 CP59.1: makro būsenos, paleidimo planavimo, Paper pateikimo ir foninės apkrovos pataisos; izoliuoti rezultatai su aiškiomis gyvo priėmimo ribomis. | [Skaityti](releases/v1.2.51-cp59.1-demo-candidate.md) |
 | `v1.2.50-cp59.1-demo-candidate` | V1.2.50 tęsia V1.2.49 darbus ir apima penkias susijusias, bet atskirai vertinamas sritis: pirmo Radar ciklo ir pagrindinio komponento užlaikymus, signalų išsaugojimą, uždarymo bei atkūrimo elgesį, istorinių ir demonstracinių būsenų tikslumą ir išorinių makro duomenų vėlavimą. Pakete pateikti tikslinių izoliuotų scenarijų rezultatai. Kartu išsaugota aiški išvada, kad bendri. | [Skaityti](releases/v1.2.50-cp59.1-demo-candidate.md) |

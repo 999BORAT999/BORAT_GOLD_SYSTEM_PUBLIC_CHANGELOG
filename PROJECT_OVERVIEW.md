@@ -2,7 +2,7 @@
 
 Ši apžvalga paaiškina BORAT GOLD SYSTEM kūrimo, integravimo, taisymo ir tikrinimo darbus pagal išsaugotus leidimų aprašus bei jų įrodymus. Ji apima Radar, AutoTrader, Research Bot Centrum ir nuo CP59 atsiradusį Brain Office. Tai dokumentuota programinės įrangos raida: atskirai aprašomi įgyvendinti pakeitimai, izoliuoti bandymai, nustatytos problemos ir dar neatliktas gyvas priėmimas.
 
-Istorijoje yra **43 paskelbti privatūs leidimai**, o naujausias pilnas paketas yra **V1.2.50**. Kiekvienam leidimui pateikiamas atskiras išsamus lietuviškas viešas įrašas. Privačioje pusėje saugomas pilnas paketas, jo kontrolinės sumos, išsamesnė techninė analizė ir pirminiai įrodymai. Versijų numerių tarpai neužpildomi išgalvotais leidimais: aprašoma tai, kas iš tikrųjų paskelbta.
+Istorijoje yra **44 paskelbti privatūs leidimai**, o naujausias pilnas paketas yra **V1.2.50**. Kiekvienam leidimui pateikiamas atskiras išsamus lietuviškas viešas įrašas. Privačioje pusėje saugomas pilnas paketas, jo kontrolinės sumos, išsamesnė techninė analizė ir pirminiai įrodymai. Versijų numerių tarpai neužpildomi išgalvotais leidimais: aprašoma tai, kas iš tikrųjų paskelbta.
 
 ## Projekto paskirtis ir atsakomybės
 
@@ -75,13 +75,13 @@ Atsarginės kopijos ir atkūrimo kvitai taip pat vertinami pagal faktinę apimt�
 
 Kontrolinio ankstesnės versijos nesėkmingo scenarijaus ir pataisyto varianto palyginimas padeda parodyti pataisos poveikį. Jis nepanaikina ankstesnių nepraėjusių bendrų stebėjimų. Pavyzdžiui, V1.2.25 viso demonstracinio stebėjimo rezultatas išliko neigiamas; vėlesnė tikslinė sėkmė jo neperrašo atgaline data.
 
-## Naujausias pilnas paketas — V1.2.52
+## Naujausias pilnas paketas — V1.2.53
 
-V1.2.52 parengtas savaitės demonstraciniam bandymui: pataisytas paleidimas, išsaugotos eilės tęstinumas, istorijos skaitymas, pagalbinių komponentų pradžia ir uždarytos sesijos darbų paskirstymas. Tikslinės izoliuotos patikros turi apibrėžtus rezultatus, tačiau bendras integruoto našumo kriterijus nepraėjo. Gyvas V1.2.52 priėmimas ir viso duomenų bazės failo patikra nepatvirtinti.
+V1.2.53 tikslina pagalbinio išsaugojimo darbą ramybės ir apkrovos metu, išlaiko jau gautą galutinio rezultato patvirtinimą anksčiau atsijungus pagalbiniam komponentui ir mažina perteklines kalendoriaus užklausas uždarytoje rinkoje. Tikslinės patikros praėjo, tačiau integruotas rezultatas liko dalinis: bendro MT5 procesoriaus apkrovos pagerėjimo matavimai neparodė. Gyvas brokerio atsidarymas ir reali pozicija šios versijos bandymuose nepatvirtinti.
 
-[Išsamus leidimo įrašas](releases/v1.2.52-cp59.1-demo-candidate.md) atskiria atliktas pataisas, tikslinius bandymus ir likusius priėmimo apribojimus.
+[Išsamus leidimo įrašas](releases/v1.2.53-cp59.1-demo-candidate.md) atskiria atliktas pataisas, tikslinius bandymus ir likusius priėmimo apribojimus.
 
-Pakete yra 959 diegimo failai. Palyginti su V1.2.51, pilname manifeste pridėta 26, pakeista 52 ir pašalinta 0 failų; diegimo dalyje atitinkamai 0, 32 ir 0. Patikrinta ZIP CRC ir visi 29883 manifesto įrašai. Šie skaičiai apibūdina failų rinkinį, ne funkcijų ar darbo valandų kiekį.
+Pakete yra 959 diegimo failai. Palyginti su V1.2.52, pilname manifeste pridėta 26, pakeista 44 ir pašalinta 0 failų; diegimo dalyje atitinkamai 0, 24 ir 0. Patikrinta ZIP CRC ir visi 29909 manifesto įrašai. Šie skaičiai apibūdina failų rinkinį, ne funkcijų ar darbo valandų kiekį.
 
 Paskelbimo metu produktas nediegiamas ir jo istoriniai testai nekartojami. Git šaltinių atskaita išlieka V1.2.26, pilnas naujos versijos turinys yra privačiame ZIP.
 

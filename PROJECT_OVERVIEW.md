@@ -22,7 +22,7 @@ The development record includes integration of existing and owner-supplied mater
 | CP59.1 / V1.2.1 and HF12 | Lifecycle and interface fixes, shared preflight, catalogue detail, health fairness, versioned identity and timing diagnostics. | Improved operator feedback and evidence continuity; version/manifest and performance follow-up remained explicit. |
 | V1.2.23–V1.2.26 | Incremental processing, durable queues, exact-input evidence, file-race recovery, checkpoint reuse and stronger release validation. | Targeted repeated work, data loss/duplication windows and misleading diagnostics without inventing missing historical results. |
 
-The public changelog contains a separate entry for each of the 16 published private releases. The gaps between published version numbers are not filled with invented milestones.
+The public changelog contains a separate entry for each of the 22 published private releases. The gaps between published version numbers are not filled with invented milestones.
 
 ## Reliability work that is easy to miss in a feature list
 
@@ -65,7 +65,15 @@ The figures below retain their original scenario boundaries. They are not added 
 
 RED/GREEN means the documented regression reproduced a failure against the relevant baseline and passed after the targeted change. Focused reviews also identified problems requiring another repair cycle, including release-receipt parsing, acknowledgement identity, shared handoff races and a combined crash/restart recovery case. These repairs are part of the recorded effort; a later scoped PASS does not erase an earlier failed integrated run.
 
-## Latest package: V1.2.26
+## Latest uploaded package: V1.2.31
+
+The current release record contains **22 uploaded packages/releases**, ending with V1.2.31. The six newer release entries cover installer identity checks (V1.2.27 HF1), Windows background-output encoding (HF2), registry/chart-liveness work (V1.2.28), component and IPC archive delivery (V1.2.29), checkpoint/RAW/GAP work (V1.2.30), and page-first GAP, RAW progress and UI creation acknowledgement (V1.2.31).
+
+V1.2.31 has **931 deployment files**. Its package labels include AutoTrader V1.1.23, Research 1.2.25, Radar V1.0.136 and Brain Office 1.0.21. Against V1.2.30, its manifest-listed package has 51 added, 37 changed and 0 removed files; the deployment tree has 0 added, 20 changed and 0 removed files.
+
+The six existing local ZIP copies were checked against their published GitHub digests and sizes, CRC and full manifests on 2026-11-29. The private Git source baseline remains V1.2.26; it is not relabeled as V1.2.31. Product builds and live acceptance were not rerun. V1.2.31 records LIVE_HOTFIX_NOT_MEASURED and remains a DEMO candidate.
+
+## V1.2.26 — historical verified source baseline (2026-11-22)
 
 V1.2.26 continues V1.2.25 across recovery correctness, cost provenance, repeated serialization, Research persistence, queue service, scanner behavior, macro history and release evidence.
 
@@ -96,7 +104,7 @@ The work is documented as software engineering and controlled verification. No v
 
 ## Independent archive check — 2026-11-22
 
-The review was extended from the latest package to **all 16 recommended archived release ZIPs**. Every downloaded canonical archive matched its GitHub SHA-256 and size, and every ZIP CRC check passed. Checksum sidecars were compared where available. Fifteen full-package manifests passed. CP58 R2 uses a separate deployment manifest: all 141 deployment files passed; its other 1,570 archive files are outside that manifest's coverage, with the outer ZIP digest and CRC still verified.
+The historical 2026-11-22 review covered **all 16 release ZIPs recommended at that time**. The six newer packages have separate 2026-11-29 local verification evidence. Every downloaded canonical archive matched its GitHub SHA-256 and size, and every ZIP CRC check passed. Checksum sidecars were compared where available. Fifteen full-package manifests passed. CP58 R2 uses a separate deployment manifest: all 141 deployment files passed; its other 1,570 archive files are outside that manifest's coverage, with the outer ZIP digest and CRC still verified.
 
 | Release | Archive bytes | Manifest scope | Verified manifest entries |
 |---|---:|---|---:|

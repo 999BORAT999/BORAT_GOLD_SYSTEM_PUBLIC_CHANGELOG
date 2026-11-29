@@ -2,7 +2,7 @@
 
 A detailed development record of a private MetaTrader 5 software project: BORAT Radar, AutoTrader, Research Bot Centrum and Brain Office. This record documents engineering work, package revisions, fixes, measured regressions, review findings and remaining acceptance work.
 
-**Latest documented package: CP59.1 V1.2.26 — DEMO package candidate.** The package is not deployment-authorized; runtime acceptance remains pending and ARM is disabled. Newest package, publication status and completed runtime acceptance are separate facts.
+**Latest uploaded package: CP59.1 V1.2.31 — DEMO hotfix candidate.** The package records release_ready=false, deployment_authorized=false, trading_arm_enabled=false and LIVE_HOTFIX_NOT_MEASURED. This is package metadata, not a new observation of the current terminal. Newest package, publication status and completed runtime acceptance are separate facts.
 
 The source code, executable packages, private audit logs and distribution downloads remain private. Public technical descriptions, module identifiers, recovery mechanisms, scoped test results and performance measurements are intentionally retained. Credentials, account identifiers, private paths and private repository links are excluded.
 
@@ -25,7 +25,7 @@ These are documented project work areas, not a claim that every component was wr
 
 ## Archive integrity check — 2026-11-22
 
-All **16 recommended release ZIPs** were freshly downloaded and matched their GitHub SHA-256 digests, byte sizes and ZIP CRC checks. Attached checksum sidecars were checked where present. **15 full-package manifests** passed; CP58 R2 instead has a separate deployment manifest, whose **141 deployment files** passed. That R2 manifest does not cover the archive's other 1,570 files, although the outer archive digest and CRC were verified.
+In the historical 2026-11-22 audit, all **16 then-recommended release ZIPs** were freshly downloaded and matched their GitHub SHA-256 digests, byte sizes and ZIP CRC checks. Attached checksum sidecars were checked where present. **15 full-package manifests** passed; CP58 R2 instead has a separate deployment manifest, whose **141 deployment files** passed. That R2 manifest does not cover the archive's other 1,570 files, although the outer archive digest and CRC were verified.
 
 The audit found a real CP59 / V1.2.0 packaging issue: 13 historical-document size/hash rows had become stale after an earlier privacy redaction. A separate corrected distribution now updates only the root manifest. All 25,718 other file contents, including all 675 deployment files, remain byte-identical to the previous redacted distribution. The previous ZIP and checksum remain retained privately for provenance; the corrected copy is explicitly identified as the recommended download.
 
@@ -33,10 +33,16 @@ This is archive maintenance, not a new software/strategy version, compilation, t
 
 ## Version and release navigation
 
-All **16 currently published private release records** have a corresponding public entry below. This count does not imply that every intermediate working version was published. System versions, CP milestones, package revisions, hotfix labels and component versions identify different layers; R2–R8.1 are not automatically new strategy versions.
+All **22 currently published private release records** have a corresponding public entry below. This count does not imply that every intermediate working version was published. System versions, CP milestones, package revisions, hotfix labels and component versions identify different layers; R2–R8.1 are not automatically new strategy versions.
 
 | Release identifier | Main documented work |
 |---|---|
+| [v1.2.31-cp59.1-demo-candidate](#release-v1-2-31-cp59-1-demo-candidate) | GAP puslapio užklausos, RAW pirmos eilutės progresas, UI kūrimo patvirtinimas ir delsų diagnostika. |
+| [v1.2.30-cp59.1-demo-candidate](#release-v1-2-30-cp59-1-demo-candidate) | Checkpoint atkūrimas, EA1/Radar etapų diagnostika ir EA2 RAW/GAP darbo sąnaudos. |
+| [v1.2.29-cp59.1-demo-candidate](#release-v1-2-29-cp59-1-demo-candidate) | Komponentų suderinimas, IPC archyvavimas, istorijos/atsarginių kopijų keliai ir savininko atidėtų darbų apskaita. |
+| [v1.2.28-cp59.1-demo-candidate](#release-v1-2-28-cp59-1-demo-candidate) | EA2 registro apsauga, grafikų atradimas ir Telegram gyvybingumo priežiūra. |
+| [v1.2.27-cp59.1-hf2](#release-v1-2-27-cp59-1-telegram-hotfix-2-demo-candidate) | Telegram HF2: pythonw.exe foninės išvesties ir diagnostikos UTF-8 pataisa. |
+| [v1.2.27-cp59.1-hf1](#release-v1-2-27-cp59-1-installer-hotfix-1-demo-candidate) | Installer HF1: suplanuotų užduočių savininko SID ir vykdymo konteksto patikra. |
 | [v1.2.26-cp59.1-demo-candidate](#release-v1-2-26-cp59-1-demo-candidate) | Crash/restart projection recovery, cost provenance, exact-state serialization reuse, queue fairness, scanner semantics and release-guard validation. |
 | [v1.2.25-cp59.1-demo-candidate](#release-v1-2-25-cp59-1-demo-candidate) | Alert delivery uncertainty, GAP/raw-frontier fairness, Radar outbox and IPC durability, history-reader separation and telemetry repairs. |
 | [v1.2.24-cp59.1-demo-candidate](#release-v1-2-24-cp59-1-demo-candidate) | S8 read/rename reconciliation, byte-accurate health packets, checkpoint timing/reuse and bounded maintenance. |
@@ -808,6 +814,15 @@ This update focuses on recovery correctness, bounded processing, and stronger ev
 
 **Priėmimo ribos:** tai ribotos apimties diegiklio DEMO pataisa, ne visos sistemos ar gyvo prekybos priėmimo įrodymas. ARM lieka savininko rankinis sprendimas.
 
+### Package comparison and archive evidence — 2026-11-29
+
+Compared with **V1.2.27 base package (not a separate uploaded GitHub release)**, the full manifest-listed package contains **4 added / 14 changed / 0 removed files**. The deployment tree has **0 added / 2 changed / 0 removed files**, with **773 deployment files** in this package.
+
+An existing local ZIP copy matched the published GitHub asset SHA-256 and exact byte size. ZIP CRC passed; all **28513 manifest entries** matched their recorded sizes and SHA-256 values. No application, installer, trading code or historical product tests were executed for this documentation review.
+
+These are package-file comparisons, including retained history and evidence, not counts of source lines, unique features, strategies or working hours. The self-manifest is excluded from its own inventory. HF1 is compared against its V1.2.27 base, which is not a separate published release; later comparisons use the explicitly named previous package. Functional and live-acceptance limits in the original entry remain in force.
+
+
 <a id="release-v1-2-27-cp59-1-telegram-hotfix-2-demo-candidate"></a>
 
 ## 2026-11-22 — CP59.1 V1.2.27 Telegram Hotfix 2 DEMO candidate
@@ -820,6 +835,15 @@ This update focuses on recovery correctness, bounded processing, and stronger ev
 - **Patikra:** Windows `pythonw.exe` paleidimas patikrintas izoliuotoje aplinkoje su imituotu tinklu ir publikavimu. Prieš pataisą klaida atkartota, po pataisos foninis režimas pasiekė publikavimo ciklą, o `--check` grąžino UTF-8 tekstą. Penkių bandomųjų įvesčių turinys nepakito; realių žinučių išsiųsta 0.
 
 **Priėmimo ribos:** tai nėra tikro Telegram rakto, išsiųstų pranešimų, automatinio paleidimo po Windows perkrovimo ar viso DEMO veikimo patvirtinimas. Jautrūs prisijungimo duomenys viešame įraše ar pakete neskelbiami.
+
+### Package comparison and archive evidence — 2026-11-29
+
+Compared with **v1.2.27-cp59.1-hf1**, the full manifest-listed package contains **4 added / 17 changed / 0 removed files**. The deployment tree has **0 added / 1 changed / 0 removed files**, with **773 deployment files** in this package.
+
+An existing local ZIP copy matched the published GitHub asset SHA-256 and exact byte size. ZIP CRC passed; all **28517 manifest entries** matched their recorded sizes and SHA-256 values. No application, installer, trading code or historical product tests were executed for this documentation review.
+
+These are package-file comparisons, including retained history and evidence, not counts of source lines, unique features, strategies or working hours. The self-manifest is excluded from its own inventory. HF1 is compared against its V1.2.27 base, which is not a separate published release; later comparisons use the explicitly named previous package. Functional and live-acceptance limits in the original entry remain in force.
+
 
 <a id="release-v1-2-28-cp59-1-demo-candidate"></a>
 
@@ -835,6 +859,15 @@ V1.2.28 tęsiama nuo V1.2.27 HF2. Pagrindinės kryptys – saugesnė modulių ar
 
 **Priėmimo ribos:** užfiksuotas ankstesnio HF2 proceso pasenęs būsenos signalas neįrodo vienos konkrečios strigimo priežasties. Reikalinga diegimo ir ilgesnio veikimo patikra DEMO aplinkoje; ARM ir brokerio būseną savininkas tikrina atskirai. Tai nėra LIVE leidimas.
 
+### Package comparison and archive evidence — 2026-11-29
+
+Compared with **v1.2.27-cp59.1-hf2**, the full manifest-listed package contains **30 added / 52 changed / 0 removed files**. The deployment tree has **0 added / 23 changed / 0 removed files**, with **773 deployment files** in this package.
+
+An existing local ZIP copy matched the published GitHub asset SHA-256 and exact byte size. ZIP CRC passed; all **28547 manifest entries** matched their recorded sizes and SHA-256 values. No application, installer, trading code or historical product tests were executed for this documentation review.
+
+These are package-file comparisons, including retained history and evidence, not counts of source lines, unique features, strategies or working hours. The self-manifest is excluded from its own inventory. HF1 is compared against its V1.2.27 base, which is not a separate published release; later comparisons use the explicitly named previous package. Functional and live-acceptance limits in the original entry remain in force.
+
+
 <a id="release-v1-2-29-cp59-1-demo-candidate"></a>
 
 ## 2026-11-26 — CP59.1 V1.2.29 DEMO package candidate
@@ -848,6 +881,15 @@ V1.2.29 sujungia patikrintus komponentų ir duomenų apdorojimo pakeitimus į at
 - **Patikros būklė:** pateikti 16 produkto programų kompiliacijos be klaidų ir įspėjimų įrodymai bei pakartotinai panaudoti konkrečiai kvalifikuoti ankstesni rezultatai. Po galutinio savininko uždarymo sprendimo naujų produkto bandymų nepaleista.
 
 **Atidėta / nepatvirtinta:** komandų viso atsako laikas su eile, dalis Brain Office/UI matavimų, keli atkūrimo ir atsarginių kopijų bandymai, dalis ilgalaikio DEMO ir duomenų pilnumo patikrų. Jie perkelti į gyvą DEMO po atskiro savininko diegimo ar į vėlesnį leidimą. Šis paketas neįrodo visų etalonų, pelningumo ar LIVE parengties.
+
+### Package comparison and archive evidence — 2026-11-29
+
+Compared with **v1.2.28-cp59.1-demo-candidate**, the full manifest-listed package contains **563 added / 150 changed / 0 removed files**. The deployment tree has **158 added / 103 changed / 0 removed files**, with **931 deployment files** in this package.
+
+An existing local ZIP copy matched the published GitHub asset SHA-256 and exact byte size. ZIP CRC passed; all **29110 manifest entries** matched their recorded sizes and SHA-256 values. No application, installer, trading code or historical product tests were executed for this documentation review.
+
+These are package-file comparisons, including retained history and evidence, not counts of source lines, unique features, strategies or working hours. The self-manifest is excluded from its own inventory. HF1 is compared against its V1.2.27 base, which is not a separate published release; later comparisons use the explicitly named previous package. Functional and live-acceptance limits in the original entry remain in force.
+
 
 <a id="release-v1-2-30-cp59-1-demo-candidate"></a>
 
@@ -863,6 +905,15 @@ V1.2.30 yra tikslinis V1.2.29 tęsinys, nagrinėjantis checkpoint/atkūrimo klai
 
 **Priėmimo ribos:** gyvo delsos p95/maksimumo ar viso DEMO veikimo priėmimas nepatvirtintas. Esamas `RECOVERY_WRITE_FAILED` HALT automatiškai neišvalomas; diegimą ir ARM būseną valdo savininkas. Tikslinis hotfix paketas nepaverčia ankstesnių atidėtų darbų užbaigtais.
 
+### Package comparison and archive evidence — 2026-11-29
+
+Compared with **v1.2.29-cp59.1-demo-candidate**, the full manifest-listed package contains **62 added / 41 changed / 0 removed files**. The deployment tree has **0 added / 22 changed / 0 removed files**, with **931 deployment files** in this package.
+
+An existing local ZIP copy matched the published GitHub asset SHA-256 and exact byte size. ZIP CRC passed; all **29172 manifest entries** matched their recorded sizes and SHA-256 values. No application, installer, trading code or historical product tests were executed for this documentation review.
+
+These are package-file comparisons, including retained history and evidence, not counts of source lines, unique features, strategies or working hours. The self-manifest is excluded from its own inventory. HF1 is compared against its V1.2.27 base, which is not a separate published release; later comparisons use the explicitly named previous package. Functional and live-acceptance limits in the original entry remain in force.
+
+
 <a id="release-v1-2-31-cp59-1-demo-candidate"></a>
 
 ## 2026-11-26 — CP59.1 V1.2.31 DEMO hotfix candidate
@@ -876,6 +927,15 @@ V1.2.31 tęsia V1.2.30 ir pataiso tris siaurus vykdymo kelius – GAP užklausų
 - **Patikros rezultatai:** 120 000 eilučių izoliuotas SQLite bandymas patvirtino išvesties ir audito paritetą bei commit/rollback elgseną; COUNT etalonas sumažėjo nuo 1 319 500 iki 300 VM žingsnių konkrečiame „no-match“ fixture. UI ribų bandymai turėjo 17/17 žalių ir 16/16 raudonų assertionų. 16 produkto programų kompiliuotos be klaidų ir įspėjimų.
 
 **Priėmimo ribos:** šie rezultatai yra tikslinių, izoliuotų SQL/adapterių ir valdomų UI ribų bandymų įrodymai – ne gyvo MT5 delsos, viso RAW srauto pilnumo ar pilnos DEMO sesijos patvirtinimas. EA1 viso atsako kriterijai ir ankstesni atidėti darbai lieka atviri; saugos, ARM ir boto strategijų taisyklės nepakeistos.
+
+### Package comparison and archive evidence — 2026-11-29
+
+Compared with **v1.2.30-cp59.1-demo-candidate**, the full manifest-listed package contains **51 added / 37 changed / 0 removed files**. The deployment tree has **0 added / 20 changed / 0 removed files**, with **931 deployment files** in this package.
+
+An existing local ZIP copy matched the published GitHub asset SHA-256 and exact byte size. ZIP CRC passed; all **29223 manifest entries** matched their recorded sizes and SHA-256 values. No application, installer, trading code or historical product tests were executed for this documentation review.
+
+These are package-file comparisons, including retained history and evidence, not counts of source lines, unique features, strategies or working hours. The self-manifest is excluded from its own inventory. HF1 is compared against its V1.2.27 base, which is not a separate published release; later comparisons use the explicitly named previous package. Functional and live-acceptance limits in the original entry remain in force.
+
 
 ## Publishing policy
 

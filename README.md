@@ -2,7 +2,7 @@
 
 A detailed development record of a private MetaTrader 5 software project: BORAT Radar, AutoTrader, Research Bot Centrum and Brain Office. This record documents engineering work, package revisions, fixes, measured regressions, review findings and remaining acceptance work.
 
-**Latest uploaded package: CP59.1 V1.2.37 — DEMO hotfix candidate.** The package records release_ready=false, deployment_authorized=false, trading_arm_enabled=false and LIVE_HOTFIX_NOT_MEASURED. This is package metadata, not a new observation of the current terminal. Newest package, publication status and completed runtime acceptance are separate facts.
+**Latest uploaded package: CP59.1 V1.2.38 — DEMO hotfix candidate.** The package records release_ready=false, deployment_authorized=false, trading_arm_enabled=false and LIVE_HOTFIX_NOT_MEASURED. This is package metadata, not a new observation of the current terminal. Newest package, publication status and completed runtime acceptance are separate facts.
 
 The source code, executable packages, private audit logs and distribution downloads remain private. Public technical descriptions, module identifiers, recovery mechanisms, scoped test results and performance measurements are intentionally retained. Credentials, account identifiers, private paths and private repository links are excluded.
 
@@ -31,9 +31,9 @@ The audit found a real CP59 / V1.2.0 packaging issue: 13 historical-document siz
 
 This is archive maintenance, not a new software/strategy version, compilation, terminal installation, runtime acceptance or profitability result. No package code or installer was executed for these checks. The full failed initial audit is retained privately alongside the correction evidence; a later PASS does not erase the detected issue.
 
-## Naujas leidimas — V1.2.37
+## Naujas leidimas — V1.2.38
 
-[Visas išplėstas V1.2.37 aprašas – kas sutvarkyta, 16 teminių dalių](releases/v1.2.37-cp59.1-demo-candidate.md). Planuotų makro sesijų pertraukų ir pasenusių duomenų atskyrimas, laukimas po atidarymo, DATA užuomina ir įspėjimų pirmumas. Aprašytos pataisos, skirtumai, neigiami scenarijai, bandymai ir likęs gyvas priėmimas.
+[Visas išplėstas V1.2.38 aprašas – kas sutvarkyta, 16 teminių dalių](releases/v1.2.38-cp59.1-demo-candidate.md). Langų ryšio ir kadrų patvirtinimo tęstinumas, checkpoint rašymo užrakto bei tikrų botų klaidų atskyrimas uždarant terminalą. Aprašytos pataisos, skirtumai, neigiami scenarijai, bandymai ir likęs gyvas priėmimas.
 
 ## Version and release navigation
 
@@ -41,6 +41,7 @@ All **28 currently published private release records** have a corresponding publ
 
 | Release identifier | Main documented work |
 |---|---|
+| [v1.2.38-cp59.1-demo-candidate](releases/v1.2.38-cp59.1-demo-candidate.md) | Langų ryšio ir kadrų patvirtinimo tęstinumas, checkpoint rašymo užrakto bei tikrų botų klaidų atskyrimas uždarant terminalą. |
 | [v1.2.37-cp59.1-demo-candidate](releases/v1.2.37-cp59.1-demo-candidate.md) | Planuotų makro sesijų pertraukų ir pasenusių duomenų atskyrimas, laukimas po atidarymo, DATA užuomina ir įspėjimų pirmumas. |
 | [v1.2.36-cp59.1-demo-candidate](releases/v1.2.36-cp59.1-demo-candidate.md) | Simuliuotų ciklų tęstinumas ir atkūrimas, istorinio nežinomo neto išlaikymas, kaštų ir AutoTrader būsenų paaiškinimai. |
 | [v1.2.35-cp59.1-demo-candidate](releases/v1.2.35-cp59.1-demo-candidate.md) | Kalendoriaus aprėptis, naujo signalo vertinimas po patvirtinto atmetimo ir AutoTrader būsenos paaiškinimai. |

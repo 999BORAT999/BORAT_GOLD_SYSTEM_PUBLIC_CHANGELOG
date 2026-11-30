@@ -2,7 +2,7 @@
 
 Ši apžvalga paaiškina BORAT GOLD SYSTEM kūrimo, integravimo, taisymo ir tikrinimo darbus pagal išsaugotus leidimų aprašus bei jų įrodymus. Ji apima Radar, AutoTrader, Research Bot Centrum ir nuo CP59 atsiradusį Brain Office. Tai dokumentuota programinės įrangos raida: atskirai aprašomi įgyvendinti pakeitimai, izoliuoti bandymai, nustatytos problemos ir dar neatliktas gyvas priėmimas.
 
-Istorijoje yra **51 paskelbtas privatus leidimas**, o naujausias pilnas paketas yra **V1.2.60**. Kiekvienam leidimui pateikiamas atskiras išsamus lietuviškas viešas įrašas. Privačioje pusėje saugomas pilnas paketas, jo kontrolinės sumos, išsamesnė techninė analizė ir pirminiai įrodymai. Versijų numerių tarpai neužpildomi išgalvotais leidimais: aprašoma tai, kas iš tikrųjų paskelbta.
+Istorijoje yra **52 paskelbti privatūs leidimai**, o naujausias pilnas paketas yra **V1.2.61**. Kiekvienam leidimui pateikiamas atskiras išsamus lietuviškas viešas įrašas. Privačioje pusėje saugomas pilnas paketas, jo kontrolinės sumos, išsamesnė techninė analizė ir pirminiai įrodymai. Versijų numerių tarpai neužpildomi išgalvotais leidimais: aprašoma tai, kas iš tikrųjų paskelbta.
 
 ## Projekto paskirtis ir atsakomybės
 
@@ -75,13 +75,13 @@ Atsarginės kopijos ir atkūrimo kvitai taip pat vertinami pagal faktinę apimt�
 
 Kontrolinio ankstesnės versijos nesėkmingo scenarijaus ir pataisyto varianto palyginimas padeda parodyti pataisos poveikį. Jis nepanaikina ankstesnių nepraėjusių bendrų stebėjimų. Pavyzdžiui, V1.2.25 viso demonstracinio stebėjimo rezultatas išliko neigiamas; vėlesnė tikslinė sėkmė jo neperrašo atgaline data.
 
-## Naujausias pilnas paketas — V1.2.60
+## Naujausias pilnas paketas — V1.2.61
 
-V1.2.60 demonstracinis kandidatas sutvarko vieno stebimo boto uždarymo atkūrimo aklavietę, išlaikant ankstesnius faktus ir nežinomo rezultato ribą. Peržiūrimos Radar, būklės istorijos, tyrimo ir Brain Office darbo porcijos. Izoliuotai sutikrintas rezultatų tęstinumas, tačiau dalis kvitų daliniai, gyvas sąsajos atsakas ir visas realios pozicijos ciklas dar nepriimti.
+V1.2.61 demonstracinis kandidatas atkuria perduodamų faktų suderinamumą, išsaugo sugadintų istorinių pranešimų originalus su aiškia trūkio riba ir plečia užstrigusio uždarymo atkūrimą. Peržiūrimas pasirenkamos diagnostikos bei ataskaitinių darbų poveikis, išplečiami tyrimo etapų matavimai. Dalinių kvitų ribos išlaikytos; naujos versijos gyvas priėmimas dar neatliktas.
 
-[Išsamus leidimo įrašas](releases/v1.2.60-cp59.1-demo-candidate.md) atskiria atliktas pataisas, tikslinius bandymus ir likusius priėmimo apribojimus.
+[Išsamus leidimo įrašas](releases/v1.2.61-cp59.1-demo-candidate.md) atskiria atliktas pataisas, tikslinius bandymus ir likusius priėmimo apribojimus.
 
-Pakete yra 970 diegimo failai. Palyginti su V1.2.59, pilname manifeste pridėta 27, pakeista 56 ir pašalinta 0 failų; diegimo dalyje atitinkamai 0, 36 ir 0. Patikrinta ZIP CRC ir visi 30137 manifesto įrašai. Šie skaičiai apibūdina failų rinkinį, ne funkcijų ar darbo valandų kiekį.
+Pakete yra 975 diegimo failai. Palyginti su V1.2.60, pilname manifeste pridėta 32, pakeista 56 ir pašalinta 0 failų; diegimo dalyje atitinkamai 5, 36 ir 0. Patikrinta ZIP CRC ir visi 30169 manifesto įrašai. Šie skaičiai apibūdina failų rinkinį, ne funkcijų ar darbo valandų kiekį.
 
 Paskelbimo metu produktas nediegiamas ir jo istoriniai testai nekartojami. Git šaltinių atskaita išlieka V1.2.26, pilnas naujos versijos turinys yra privačiame ZIP.
 

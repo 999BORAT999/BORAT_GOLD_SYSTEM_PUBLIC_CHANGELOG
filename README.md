@@ -2,11 +2,11 @@
 
 Čia aprašomi privataus MetaTrader 5 projekto BORAT Radar, AutoTrader, Research Bot Centrum ir Brain Office kūrimo, integravimo, taisymo bei tikrinimo darbai. Viešai pateikiama, kas pasikeitė, kodėl reikėjo pataisos, ką parodė bandymai ir kokie klausimai liko atviri. Pilni paketai bei realizavimo įrodymai saugomi privačiai.
 
-## Naujausias pilnas paketas — V1.2.56
+## Naujausias pilnas paketas — V1.2.57
 
-Istorijoje yra **47 paskelbti privatūs leidimai**. V1.2.56 demonstracinis kandidatas gerina Brain Office priežiūros tęstinumą ir užsitęsimo diagnostiką, taiso pagalbinio proceso paleidimą po terminalo perkrovimo bei įgyvendina 73 papildomų botų prijungimą stebėjimui. Patvirtinti tiksliniai izoliuoti bandymai ir 16 naujų surinkimų. Visų botų aktyvus vykdymas bei gyvas priėmimas nepatvirtinti, viena istorinė patikra tebėra su pasenusiu šaltinio lūkesčiu.
+Istorijoje yra **48 paskelbti privatūs leidimai**. V1.2.57 demonstracinis kandidatas apima rinkos atidarymo darbų tęstinumą, užstrigusios išsaugojimo užklausos pataisą, patvirtintų tikų atkūrimą ir suprantamesnį būklės rodymą. Izoliuotai patikrintas sesijų pranešimų elgesys bei atrinktų botų laukimas, kai duomenys dar ruošiami. Istorinio trūkio paveikti rezultatai neperklasifikuojami į patikimus, o gyvos aplinkos priėmimas lieka atviras.
 
-[Išsamus V1.2.56 aprašas](releases/v1.2.56-cp59.1-demo-candidate.md). Gyvas priėmimas vertinamas atskirai nuo šio paskelbimo.
+[Išsamus V1.2.57 aprašas](releases/v1.2.57-cp59.1-demo-candidate.md). Gyvas priėmimas vertinamas atskirai nuo šio paskelbimo.
 
 ## Kaip skaityti šią istoriją
 
@@ -44,6 +44,7 @@ Aprašai išplėsti tiek, kiek leidžia tikri šaltiniai. Siauro diegiklio ar pa
 
 | Leidimo žyma | Dokumentuoti darbai | Išsamus aprašas |
 |---|---|---|
+| `v1.2.57-cp59.1-demo-candidate` | V1.2.57 tikslina rinkos atidarymo darbų paskirstymą, sutvarko išsaugojimo užklausos užbaigimą, gerina tikų atkūrimo ir sistemos būklės tikslumą bei Telegram sesijų pranešimus. Istoriniai nepatikimi rezultatai išlaiko savo ribas; gyvas priėmimas neatliktas. | [Skaityti](releases/v1.2.57-cp59.1-demo-candidate.md) |
 | `v1.2.56-cp59.1-demo-candidate` | V1.2.56 tikslina Brain Office foninį valymą ir diagnostiką, sutvarko pagalbinio proceso paleidimą po perkrovimo bei prijungia 73 papildomus botus stebėjimo režimui. Izoliuoti bandymai praėjo, gyvas priėmimas neatliktas; viena paveldėta istorinė patikra lieka neatitinkanti šaltinių. | [Skaityti](releases/v1.2.56-cp59.1-demo-candidate.md) |
 | `v1.2.55-cp59.1-demo-candidate` | V1.2.55 gerina Brain Office užklausų aptarnavimą foninio TOP ir valymo metu, suvestinių tęstinumą bei uždarytos rinkos pateikimą. Sutvarkyta EXIT kopijų atitiktis ir vieno pasenusio AutoTrader įrašo saugus pašalinimas; gyvas priėmimas bei sutankinimas neatlikti. | [Skaityti](releases/v1.2.55-cp59.1-demo-candidate.md) |
 | `v1.2.54-cp59.1-demo-candidate` | V1.2.54 CP59.1: botų sąrašo, registro ir Brain Office istorijos suderinimas, izoliuotai patikrintas valymas bei aiškiai paliktas EA1 adapterio apribojimas. | [Skaityti](releases/v1.2.54-cp59.1-demo-candidate.md) |

@@ -2,11 +2,11 @@
 
 Čia aprašomi privataus MetaTrader 5 projekto BORAT Radar, AutoTrader, Research Bot Centrum ir Brain Office kūrimo, integravimo, taisymo bei tikrinimo darbai. Viešai pateikiama, kas pasikeitė, kodėl reikėjo pataisos, ką parodė bandymai ir kokie klausimai liko atviri. Pilni paketai bei realizavimo įrodymai saugomi privačiai.
 
-## Naujausias pilnas paketas — V1.2.61
+## Naujausias pilnas paketas — V1.2.62
 
-Istorijoje yra **52 paskelbti privatūs leidimai**. V1.2.61 demonstracinis kandidatas atkuria perduodamų faktų suderinamumą, išsaugo sugadintų istorinių pranešimų originalus su aiškia trūkio riba ir plečia užstrigusio uždarymo atkūrimą. Peržiūrimas pasirenkamos diagnostikos bei ataskaitinių darbų poveikis, išplečiami tyrimo etapų matavimai. Dalinių kvitų ribos išlaikytos; naujos versijos gyvas priėmimas dar neatliktas.
+Istorijoje yra **53 paskelbti privatūs leidimai**. V1.2.62 galutinis demonstracinio kandidato ZIP apima parengties rodinį po perkrovimo, istorinių trūkių pateikimą, išsaugojimo atšaukimo tęstinumą ir mažesnes pagalbinių darbų porcijas. Galutiniai komponentai susieti su vėlesne gyva imtimi. Bendros ataskaitos PASS, tačiau joje yra trys tyrimo kvietimų viršijimai, Telegram įrodymai daliniai, o originalaus manifesto priėmimo laukai nepakeisti.
 
-[Išsamus V1.2.61 aprašas](releases/v1.2.61-cp59.1-demo-candidate.md). Gyvas priėmimas vertinamas atskirai nuo šio paskelbimo.
+[Išsamus V1.2.62 aprašas](releases/v1.2.62-cp59.1-demo-candidate.md). Gyvas priėmimas vertinamas atskirai nuo šio paskelbimo.
 
 ## Kaip skaityti šią istoriją
 
@@ -44,6 +44,7 @@ Aprašai išplėsti tiek, kiek leidžia tikri šaltiniai. Siauro diegiklio ar pa
 
 | Leidimo žyma | Dokumentuoti darbai | Išsamus aprašas |
 |---|---|---|
+| `v1.2.62-cp59.1-demo-candidate` | V1.2.62 galutinis archyvas: AutoTrader parengties paaiškinimas, istorinių trūkių ir dabartinių įspėjimų atskyrimas, būsenų išsaugojimo bei pagalbinių darbų pataisos. Yra gyva demonstracinė imtis, bet liko trys tyrimo trukmės viršijimai; bendras PASS jų nepanaikina. | [Skaityti](releases/v1.2.62-cp59.1-demo-candidate.md) |
 | `v1.2.61-cp59.1-demo-candidate` | V1.2.61 taiso faktų formato suderinamumą ir aktyvaus boto uždarymo atkūrimą, išsaugo sugadintos istorijos originalus bei tikslina diagnostikos ir ataskaitinių darbų paskirstymą. Neįrodomi rezultatai neatkuriami iš prielaidų; dalis trukmių įrodymų lieka daliniai, gyvas priėmimas laukia. | [Skaityti](releases/v1.2.61-cp59.1-demo-candidate.md) |
 | `v1.2.60-cp59.1-demo-candidate` | V1.2.60 taiso užstrigusį stebėjimo uždarymo atkūrimą, tikslina Radar ir būklės istorijos darbo porcijas, tyrimo užbaigimą bei Brain Office analizės tęstinumą. Nežinomi uždarymo duomenys neišgalvojami; dalies vykdymo bandymų statusas dalinis, gyvas priėmimas laukia. | [Skaityti](releases/v1.2.60-cp59.1-demo-candidate.md) |
 | `v1.2.59-cp59.1-demo-candidate` | V1.2.59 taiso istorijos atkūrimo sustojimą dėl brokerio istorijos neatitikimo, tikslina pagrindinės bei tyrimo programų darbų paskirstymą ir kalendoriaus būsenos tęstinumą. Dalies trukmių bandymų statusas dalinis; naujos versijos gyvas priėmimas dar neatliktas. | [Skaityti](releases/v1.2.59-cp59.1-demo-candidate.md) |

@@ -2,7 +2,7 @@
 
 Ši apžvalga paaiškina BORAT GOLD SYSTEM kūrimo, integravimo, taisymo ir tikrinimo darbus pagal išsaugotus leidimų aprašus bei jų įrodymus. Ji apima Radar, AutoTrader, Research Bot Centrum ir nuo CP59 atsiradusį Brain Office. Tai dokumentuota programinės įrangos raida: atskirai aprašomi įgyvendinti pakeitimai, izoliuoti bandymai, nustatytos problemos ir dar neatliktas gyvas priėmimas.
 
-Istorijoje yra **55 paskelbti privatūs leidimai**, o naujausias pilnas paketas yra **V1.2.64**. Kiekvienam leidimui pateikiamas atskiras išsamus lietuviškas viešas įrašas. Privačioje pusėje saugomas pilnas paketas, jo kontrolinės sumos, išsamesnė techninė analizė ir pirminiai įrodymai. Versijų numerių tarpai neužpildomi išgalvotais leidimais: aprašoma tai, kas iš tikrųjų paskelbta.
+Istorijoje yra **56 paskelbti privatūs leidimai**, o naujausias pilnas paketas yra **V1.2.65**. Kiekvienam leidimui pateikiamas atskiras išsamus lietuviškas viešas įrašas. Privačioje pusėje saugomas pilnas paketas, jo kontrolinės sumos, išsamesnė techninė analizė ir pirminiai įrodymai. Versijų numerių tarpai neužpildomi išgalvotais leidimais: aprašoma tai, kas iš tikrųjų paskelbta.
 
 ## Projekto paskirtis ir atsakomybės
 
@@ -75,13 +75,13 @@ Atsarginės kopijos ir atkūrimo kvitai taip pat vertinami pagal faktinę apimt�
 
 Kontrolinio ankstesnės versijos nesėkmingo scenarijaus ir pataisyto varianto palyginimas padeda parodyti pataisos poveikį. Jis nepanaikina ankstesnių nepraėjusių bendrų stebėjimų. Pavyzdžiui, V1.2.25 viso demonstracinio stebėjimo rezultatas išliko neigiamas; vėlesnė tikslinė sėkmė jo neperrašo atgaline data.
 
-## Naujausias pilnas paketas — V1.2.64
+## Naujausias pilnas paketas — V1.2.65
 
-V1.2.64 galutinis demonstracinio kandidato ZIP apima mažesnes istorijos darbo porcijas, papildomą uždarymų eksportą, istorijos parengtį ir faktų I/O pataisą. TEST3 nepraėjo; TEST4 po įšilimo EA1 viršijimų nėra, tačiau bendras statusas FAIL dėl likusių sąlygų. Ankstesnės eilės hipotezės pavėlavo, pirminiai signalai išliko. Savininkas užbaigs gyvą sandorio, atviros pozicijos ir pranešimo patikrą.
+V1.2.65 galutinis demonstracinio kandidato ZIP apima uždarymo atkūrimą išlaikant brokerio rezultatą, vienodo lygio paruoštų darbų eiliškumą ir skaidresnį Telegram uždarymo pranešimą. Pateiktos 65, 9 ir 11 tikslinių patikrų sėkmės. Vėlesnė maždaug 6,5 min. gyva imtis turi atkūrimo bei siuntimo įrodymų, tačiau tai nėra pilnas 30 min. sandorių priėmimas.
 
-[Išsamus leidimo įrašas](releases/v1.2.64-cp59.1-demo-candidate.md) atskiria atliktas pataisas, tikslinius bandymus ir likusius priėmimo apribojimus.
+[Išsamus leidimo įrašas](releases/v1.2.65-cp59.1-demo-candidate.md) atskiria atliktas pataisas, tikslinius bandymus ir likusius priėmimo apribojimus.
 
-Pakete yra 983 diegimo failai. Palyginti su V1.2.63, pilname manifeste pridėta 28, pakeista 54 ir pašalinta 0 failų; diegimo dalyje atitinkamai 1, 34 ir 0. Patikrinta ZIP CRC ir visi 30258 manifesto įrašai. Šie skaičiai apibūdina failų rinkinį, ne funkcijų ar darbo valandų kiekį.
+Pakete yra 983 diegimo failai. Palyginti su V1.2.64, pilname manifeste pridėta 27, pakeista 46 ir pašalinta 0 failų; diegimo dalyje atitinkamai 0, 26 ir 0. Patikrinta ZIP CRC ir visi 30285 manifesto įrašai. Šie skaičiai apibūdina failų rinkinį, ne funkcijų ar darbo valandų kiekį.
 
 Paskelbimo metu produktas nediegiamas ir jo istoriniai testai nekartojami. Git šaltinių atskaita išlieka V1.2.26, pilnas naujos versijos turinys yra privačiame ZIP.
 

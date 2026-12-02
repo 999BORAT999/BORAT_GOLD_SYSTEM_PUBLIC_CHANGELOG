@@ -2,11 +2,11 @@
 
 Čia aprašomi privataus MetaTrader 5 projekto BORAT Radar, AutoTrader, Research Bot Centrum ir Brain Office kūrimo, integravimo, taisymo bei tikrinimo darbai. Viešai pateikiama, kas pasikeitė, kodėl reikėjo pataisos, ką parodė bandymai ir kokie klausimai liko atviri. Pilni paketai bei realizavimo įrodymai saugomi privačiai.
 
-## Naujausias pilnas paketas — V1.2.66
+## Naujausias pilnas paketas — V1.2.67
 
-Istorijoje yra **57 paskelbti privatūs leidimai**. V1.2.66 galutinis demonstracinio kandidato ZIP apima atrinkto boto pilno indikatorių rinkinio parengtį, indeksuotą sveikatos duomenų atranką ir tikslesnį vykdymo matavimą. Izoliuotai patikrintos įvestys ir eilučių tvarka. Vėlesnė daugiau nei pusvalandžio imtis nepakeičia istorinių EXIT trūkių ir nepatvirtina viso sandorių ar rinkos atidarymo priėmimo.
+Istorijoje yra **58 paskelbti privatūs leidimai**. V1.2.67 galutinis demonstracinio kandidato ZIP apima tęstinį tyrimo vertinimą, aktualesnio Radar vaizdo pateikimą ir grafikų bei uždarymo atkūrimo pataisas. Vėlesnėje imtyje liko vienas EA1 viršijimas; visas aktyvus priėmimas nepatvirtintas. Savininko pateiktas 2026-12-02 demonstracinis rezultatas: +1 279,0 pts ir +11,77 EUR.
 
-[Išsamus V1.2.66 aprašas](releases/v1.2.66-cp59.1-demo-candidate.md). Gyvas priėmimas vertinamas atskirai nuo šio paskelbimo.
+[Išsamus V1.2.67 aprašas](releases/v1.2.67-cp59.1-demo-candidate.md). Gyvas priėmimas vertinamas atskirai nuo šio paskelbimo.
 
 ## Kaip skaityti šią istoriją
 
@@ -44,6 +44,7 @@ Aprašai išplėsti tiek, kiek leidžia tikri šaltiniai. Siauro diegiklio ar pa
 
 | Leidimo žyma | Dokumentuoti darbai | Išsamus aprašas |
 |---|---|---|
+| `v1.2.67-cp59.1-demo-candidate` | V1.2.67 tęsia vertinimą su ta pačia įvestimi, tikslina Radar aktualumą, grafikų atkūrimą ir dalinį uždarymą. Gyvoje imtyje liko vienas EA1 viršijimas. Savininko 2026-12-02 demo pastaba: +1 279,0 pts ir +11,77 EUR. | [Skaityti](releases/v1.2.67-cp59.1-demo-candidate.md) |
 | `v1.2.66-cp59.1-demo-candidate` | V1.2.66 tikslina indikatorių parengtį, sveikatos ataskaitos puslapiavimą ir vykdymo etapų matavimus. Istorinių EXIT rezultatų patikimai atkurti nepavyko. Vėlesnėje gyvoje imtyje dalis rodiklių teigiami, bet liko sustabdymo įrašas ir nepatvirtintas visas brokerio priėmimas. | [Skaityti](releases/v1.2.66-cp59.1-demo-candidate.md) |
 | `v1.2.65-cp59.1-demo-candidate` | V1.2.65 taiso uždarymo atkūrimą, paruoštų EA1 darbų eiliškumą ir Telegram uždarymo pateikimą, kai atidarymo pranešimas nepatvirtintas. Izoliuotos patikros praėjo; vėlesnė trumpa gyva imtis parodė konkrečius rezultatus, bet pilnas sandorių priėmimas dar nepatvirtintas. | [Skaityti](releases/v1.2.65-cp59.1-demo-candidate.md) |
 | `v1.2.64-cp59.1-demo-candidate` | V1.2.64 galutinis archyvas: operacijų istorijos, papildomo eksporto, parengties ir faktų aptarnavimo pataisos bei aiškesni pranešimai. TEST4 EA1 rodiklis pagerėjo, bet bendras gyvas priėmimas FAIL; brokerio sandorį, atvirą poziciją ir pranešimą dar tikrins savininkas. | [Skaityti](releases/v1.2.64-cp59.1-demo-candidate.md) |

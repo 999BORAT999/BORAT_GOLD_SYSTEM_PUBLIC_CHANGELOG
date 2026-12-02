@@ -2,7 +2,7 @@
 
 Ši apžvalga paaiškina BORAT GOLD SYSTEM kūrimo, integravimo, taisymo ir tikrinimo darbus pagal išsaugotus leidimų aprašus bei jų įrodymus. Ji apima Radar, AutoTrader, Research Bot Centrum ir nuo CP59 atsiradusį Brain Office. Tai dokumentuota programinės įrangos raida: atskirai aprašomi įgyvendinti pakeitimai, izoliuoti bandymai, nustatytos problemos ir dar neatliktas gyvas priėmimas.
 
-Istorijoje yra **57 paskelbti privatūs leidimai**, o naujausias pilnas paketas yra **V1.2.66**. Kiekvienam leidimui pateikiamas atskiras išsamus lietuviškas viešas įrašas. Privačioje pusėje saugomas pilnas paketas, jo kontrolinės sumos, išsamesnė techninė analizė ir pirminiai įrodymai. Versijų numerių tarpai neužpildomi išgalvotais leidimais: aprašoma tai, kas iš tikrųjų paskelbta.
+Istorijoje yra **58 paskelbti privatūs leidimai**, o naujausias pilnas paketas yra **V1.2.67**. Kiekvienam leidimui pateikiamas atskiras išsamus lietuviškas viešas įrašas. Privačioje pusėje saugomas pilnas paketas, jo kontrolinės sumos, išsamesnė techninė analizė ir pirminiai įrodymai. Versijų numerių tarpai neužpildomi išgalvotais leidimais: aprašoma tai, kas iš tikrųjų paskelbta.
 
 ## Projekto paskirtis ir atsakomybės
 
@@ -75,13 +75,13 @@ Atsarginės kopijos ir atkūrimo kvitai taip pat vertinami pagal faktinę apimt�
 
 Kontrolinio ankstesnės versijos nesėkmingo scenarijaus ir pataisyto varianto palyginimas padeda parodyti pataisos poveikį. Jis nepanaikina ankstesnių nepraėjusių bendrų stebėjimų. Pavyzdžiui, V1.2.25 viso demonstracinio stebėjimo rezultatas išliko neigiamas; vėlesnė tikslinė sėkmė jo neperrašo atgaline data.
 
-## Naujausias pilnas paketas — V1.2.66
+## Naujausias pilnas paketas — V1.2.67
 
-V1.2.66 galutinis demonstracinio kandidato ZIP apima atrinkto boto pilno indikatorių rinkinio parengtį, indeksuotą sveikatos duomenų atranką ir tikslesnį vykdymo matavimą. Izoliuotai patikrintos įvestys ir eilučių tvarka. Vėlesnė daugiau nei pusvalandžio imtis nepakeičia istorinių EXIT trūkių ir nepatvirtina viso sandorių ar rinkos atidarymo priėmimo.
+V1.2.67 galutinis demonstracinio kandidato ZIP apima tęstinį tyrimo vertinimą, aktualesnio Radar vaizdo pateikimą ir grafikų bei uždarymo atkūrimo pataisas. Vėlesnėje imtyje liko vienas EA1 viršijimas; visas aktyvus priėmimas nepatvirtintas. Savininko pateiktas 2026-12-02 demonstracinis rezultatas: +1 279,0 pts ir +11,77 EUR.
 
-[Išsamus leidimo įrašas](releases/v1.2.66-cp59.1-demo-candidate.md) atskiria atliktas pataisas, tikslinius bandymus ir likusius priėmimo apribojimus.
+[Išsamus leidimo įrašas](releases/v1.2.67-cp59.1-demo-candidate.md) atskiria atliktas pataisas, tikslinius bandymus ir likusius priėmimo apribojimus.
 
-Pakete yra 984 diegimo failai. Palyginti su V1.2.65, pilname manifeste pridėta 28, pakeista 48 ir pašalinta 0 failų; diegimo dalyje atitinkamai 1, 28 ir 0. Patikrinta ZIP CRC ir visi 30313 manifesto įrašai. Šie skaičiai apibūdina failų rinkinį, ne funkcijų ar darbo valandų kiekį.
+Pakete yra 985 diegimo failai. Palyginti su V1.2.66, pilname manifeste pridėta 28, pakeista 48 ir pašalinta 0 failų; diegimo dalyje atitinkamai 1, 28 ir 0. Patikrinta ZIP CRC ir visi 30341 manifesto įrašai. Šie skaičiai apibūdina failų rinkinį, ne funkcijų ar darbo valandų kiekį.
 
 Paskelbimo metu produktas nediegiamas ir jo istoriniai testai nekartojami. Git šaltinių atskaita išlieka V1.2.26, pilnas naujos versijos turinys yra privačiame ZIP.
 
